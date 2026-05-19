@@ -1,0 +1,9 @@
+C:\Users\2327829\source\repos\ChamberWebApp\InterfaceLayer\bin\Debug\InterfaceLayer.dll
+C:\Users\2327829\source\repos\ChamberWebApp\InterfaceLayer\bin\Debug\InterfaceLayer.pdb
+C:\Users\2327829\source\repos\ChamberWebApp\InterfaceLayer\bin\Debug\HospitalModels.dll
+C:\Users\2327829\source\repos\ChamberWebApp\InterfaceLayer\bin\Debug\HospitalModels.pdb
+C:\Users\2327829\source\repos\ChamberWebApp\InterfaceLayer\obj\Debug\InterfaceLayer.csproj.AssemblyReference.cache
+C:\Users\2327829\source\repos\ChamberWebApp\InterfaceLayer\obj\Debug\InterfaceLayer.csproj.CoreCompileInputs.cache
+C:\Users\2327829\source\repos\ChamberWebApp\InterfaceLayer\obj\Debug\Interfac.6FB984CA.Up2Date
+C:\Users\2327829\source\repos\ChamberWebApp\InterfaceLayer\obj\Debug\InterfaceLayer.dll
+C:\Users\2327829\source\repos\ChamberWebApp\InterfaceLayer\obj\Debug\InterfaceLayer.pdb

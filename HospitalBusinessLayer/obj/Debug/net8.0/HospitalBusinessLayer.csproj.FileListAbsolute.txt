@@ -1,0 +1,11 @@
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalBusinessLayer\bin\Debug\net8.0\HospitalBusinessLayer.deps.json
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalBusinessLayer\bin\Debug\net8.0\HospitalBusinessLayer.dll
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalBusinessLayer\bin\Debug\net8.0\HospitalBusinessLayer.pdb
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalBusinessLayer\obj\Debug\net8.0\HospitalBusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalBusinessLayer\obj\Debug\net8.0\HospitalBusinessLayer.AssemblyInfoInputs.cache
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalBusinessLayer\obj\Debug\net8.0\HospitalBusinessLayer.AssemblyInfo.cs
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalBusinessLayer\obj\Debug\net8.0\HospitalBusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalBusinessLayer\obj\Debug\net8.0\HospitalBusinessLayer.dll
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalBusinessLayer\obj\Debug\net8.0\refint\HospitalBusinessLayer.dll
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalBusinessLayer\obj\Debug\net8.0\HospitalBusinessLayer.pdb
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalBusinessLayer\obj\Debug\net8.0\ref\HospitalBusinessLayer.dll

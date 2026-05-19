@@ -1,0 +1,1546 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|HospitalsManagementSystem||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F56A794-5DB3-467B-A06D-D588829F94C0}|HospitalBusinessRepositoryLayer\\HospitalBusinessRepositoryLayer.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalbusinessrepositorylayer\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F56A794-5DB3-467B-A06D-D588829F94C0}|HospitalBusinessRepositoryLayer\\HospitalBusinessRepositoryLayer.csproj|solutionrelative:hospitalbusinessrepositorylayer\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalmodels\\hospitalmodels\\userimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|solutionrelative:hospitalmodels\\hospitalmodels\\userimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalmodels\\hospitalmodels\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|solutionrelative:hospitalmodels\\hospitalmodels\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalmodels\\hospitalmodels\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|solutionrelative:hospitalmodels\\hospitalmodels\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalmodels\\hospitalmodels\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|solutionrelative:hospitalmodels\\hospitalmodels\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalmodels\\hospitalmodels\\hospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|solutionrelative:hospitalmodels\\hospitalmodels\\hospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalmodels\\hospitalmodels\\doctorresignationlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|solutionrelative:hospitalmodels\\hospitalmodels\\doctorresignationlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|c:\\users\\2327829\\source\\repos\\chamberwebapp\\hospitalmodels\\hospitalmodels\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|solutionrelative:hospitalmodels\\hospitalmodels\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalmodels\\hospitalmodels\\diagnosisreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|solutionrelative:hospitalmodels\\hospitalmodels\\diagnosisreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalmodels\\hospitalmodels\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|solutionrelative:hospitalmodels\\hospitalmodels\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalmodels\\hospitalmodels\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{871E05EC-0654-4B66-BF86-99231B4A4FFD}|HospitalModels\\HospitalModels.csproj|solutionrelative:hospitalmodels\\hospitalmodels\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F0A1145-AB9F-44D0-BC11-F59E3B4B3410}|Solution Items{2F0A1145-AB9F-44D0-BC11-F59E3B4B3410}|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\SqlQuery_1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{2F0A1145-AB9F-44D0-BC11-F59E3B4B3410}|Solution Items{2F0A1145-AB9F-44D0-BC11-F59E3B4B3410}|solutionrelative:SqlQuery_1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\doctor\\allappoinments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\doctor\\allappoinments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\home\\createpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\home\\createpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|c:\\users\\2327829\\source\\repos\\chamberwebapp\\hospitalsmanagementsystem\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\missedappointments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\missedappointments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|c:\\users\\2327829\\source\\repos\\chamberwebapp\\hospitalsmanagementsystem\\views\\patient\\javascript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\javascript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\deletepatient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\deletepatient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\consultandbook.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\consultandbook.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\checkavailability.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\checkavailability.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\bookappointment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\bookappointment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\patientindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\patientindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\viewappointments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\viewappointments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\shared\\bookingsuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\shared\\bookingsuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F56A794-5DB3-467B-A06D-D588829F94C0}|HospitalBusinessRepositoryLayer\\HospitalBusinessRepositoryLayer.csproj|c:\\users\\2327829\\source\\repos\\chamberwebapp\\hospitalbusinessrepositorylayer\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F56A794-5DB3-467B-A06D-D588829F94C0}|HospitalBusinessRepositoryLayer\\HospitalBusinessRepositoryLayer.csproj|solutionrelative:hospitalbusinessrepositorylayer\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F56A794-5DB3-467B-A06D-D588829F94C0}|HospitalBusinessRepositoryLayer\\HospitalBusinessRepositoryLayer.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalbusinessrepositorylayer\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F56A794-5DB3-467B-A06D-D588829F94C0}|HospitalBusinessRepositoryLayer\\HospitalBusinessRepositoryLayer.csproj|solutionrelative:hospitalbusinessrepositorylayer\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9409F5D0-DBB5-4091-916B-AB40355EB5AF}|HospitalDataLayer\\HospitalDataLayer.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitaldatalayer\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9409F5D0-DBB5-4091-916B-AB40355EB5AF}|HospitalDataLayer\\HospitalDataLayer.csproj|solutionrelative:hospitaldatalayer\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\packages\\Unity.Mvc5.1.4.0\\Readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:packages\\Unity.Mvc5.1.4.0\\Readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\shared\\patientlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\shared\\patientlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\viewimage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\viewimage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\shared\\adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\shared\\adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\shared\\doctorlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\shared\\doctorlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\shared\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\shared\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\doctor\\doctorindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\doctor\\doctorindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\doctor\\showappointments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\doctor\\showappointments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\viewprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\viewprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9409F5D0-DBB5-4091-916B-AB40355EB5AF}|HospitalDataLayer\\HospitalDataLayer.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitaldatalayer\\migrations\\202404200123353_new1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9409F5D0-DBB5-4091-916B-AB40355EB5AF}|HospitalDataLayer\\HospitalDataLayer.csproj|solutionrelative:hospitaldatalayer\\migrations\\202404200123353_new1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9409F5D0-DBB5-4091-916B-AB40355EB5AF}|HospitalDataLayer\\HospitalDataLayer.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitaldatalayer\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9409F5D0-DBB5-4091-916B-AB40355EB5AF}|HospitalDataLayer\\HospitalDataLayer.csproj|solutionrelative:hospitaldatalayer\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\viewdoctorprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\viewdoctorprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{718CACF9-D900-4BC4-9212-F8CA6069A111}|InterfaceLayer\\InterfaceLayer.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\interfacelayer\\ipatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{718CACF9-D900-4BC4-9212-F8CA6069A111}|InterfaceLayer\\InterfaceLayer.csproj|solutionrelative:interfacelayer\\ipatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\searchdoctors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\searchdoctors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\doctorsbyhospital.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\doctorsbyhospital.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\gethospitalid1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\gethospitalid1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\seepatients.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\seepatients.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{718CACF9-D900-4BC4-9212-F8CA6069A111}|InterfaceLayer\\InterfaceLayer.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\interfacelayer\\iadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{718CACF9-D900-4BC4-9212-F8CA6069A111}|InterfaceLayer\\InterfaceLayer.csproj|solutionrelative:interfacelayer\\iadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\gethospitalid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\gethospitalid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\seepayments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\seepayments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\paientsbyhospital.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\paientsbyhospital.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\seedoctors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\seedoctors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\adddoctor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\adddoctor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\viewdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\viewdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\transactionhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\transactionhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\viewreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\viewreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\doctor\\viewimage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\doctor\\viewimage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\viewimage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\viewimage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\doctor\\generatereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\doctor\\generatereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\doctor\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\doctor\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\home\\uploaddocimage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\home\\uploaddocimage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\home\\uploadadminimage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\home\\uploadadminimage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\getalldoctorslogs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\getalldoctorslogs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{718CACF9-D900-4BC4-9212-F8CA6069A111}|InterfaceLayer\\InterfaceLayer.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\interfacelayer\\idoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{718CACF9-D900-4BC4-9212-F8CA6069A111}|InterfaceLayer\\InterfaceLayer.csproj|solutionrelative:interfacelayer\\idoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\patient\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\patient\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\doctor\\viewdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\doctor\\viewdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\doctor\\viewconsultedpatients.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\doctor\\viewconsultedpatients.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\doctor\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\doctor\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\doctor\\resign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\doctor\\resign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\admin\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\admin\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\views\\home\\uploadimage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\views\\home\\uploadimage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\content\\bootstrap-cyborg.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\content\\bootstrap-cyborg.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\hospitalsmanagementsystem\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|solutionrelative:hospitalsmanagementsystem\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F0A1145-AB9F-44D0-BC11-F59E3B4B3410}|Solution Items{2F0A1145-AB9F-44D0-BC11-F59E3B4B3410}|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\SqlQuery_1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{2F0A1145-AB9F-44D0-BC11-F59E3B4B3410}|Solution Items{2F0A1145-AB9F-44D0-BC11-F59E3B4B3410}|solutionrelative:SqlQuery_1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F0A1145-AB9F-44D0-BC11-F59E3B4B3410}|Solution Items{2F0A1145-AB9F-44D0-BC11-F59E3B4B3410}|C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\SqlQuery_1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame",
+      "RelativeMoniker": "D:0:0:{2F0A1145-AB9F-44D0-BC11-F59E3B4B3410}|Solution Items{2F0A1145-AB9F-44D0-BC11-F59E3B4B3410}|solutionrelative:SqlQuery_1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FA6C3D7-CA5A-4AAF-B0B9-1E6DD9937AC9}|HospitalsManagementSystem\\HospitalsManagementSystem.csproj|c:\\users\\2327829\\source\\repos\\chamberwebapp\\hospitalsmanagementsystem\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|909d16b3-c8e8-43d1-a2b8-26ea0d4b6b57"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ViewDoctorProfile.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ViewDoctorProfile.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\ViewDoctorProfile.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ViewDoctorProfile.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\ViewDoctorProfile.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEUAAABxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-19T22:29:02.922Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Controllers\\DoctorController.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "HospitalsManagementSystem\\Controllers\\DoctorController.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAQwBsAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T23:22:24.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnityConfig.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\App_Start\\UnityConfig.cs",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\App_Start\\UnityConfig.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\App_Start\\UnityConfig.cs",
+              "RelativeToolTip": "HospitalsManagementSystem\\App_Start\\UnityConfig.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAQwBMAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T04:59:59.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Global.asax.cs",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Global.asax.cs",
+              "RelativeToolTip": "HospitalsManagementSystem\\Global.asax.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABIAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T05:01:33.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalBusinessRepositoryLayer\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "HospitalBusinessRepositoryLayer\\PatientRepository.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalBusinessRepositoryLayer\\PatientRepository.cs",
+              "RelativeToolTip": "HospitalBusinessRepositoryLayer\\PatientRepository.cs",
+              "ViewState": "AQIAALUAAAAAAAAAAAAswDsBAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T06:05:00.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserImage.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\UserImage.cs",
+              "RelativeDocumentMoniker": "HospitalModels\\HospitalModels\\UserImage.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\UserImage.cs",
+              "RelativeToolTip": "HospitalModels\\HospitalModels\\UserImage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T04:09:59.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HospitalsManagementSystem",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\HospitalsManagementSystem.csproj",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\HospitalsManagementSystem.csproj",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\HospitalsManagementSystem.csproj",
+              "RelativeToolTip": "HospitalsManagementSystem\\HospitalsManagementSystem.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-04-19T19:48:01.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Payment.cs",
+              "RelativeDocumentMoniker": "HospitalModels\\HospitalModels\\Payment.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Payment.cs",
+              "RelativeToolTip": "HospitalModels\\HospitalModels\\Payment.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAqwBYAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-19T09:53:06.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Login.cs",
+              "RelativeDocumentMoniker": "HospitalModels\\HospitalModels\\Login.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Login.cs",
+              "RelativeToolTip": "HospitalModels\\HospitalModels\\Login.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABUAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T11:09:08.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Patient.cs",
+              "RelativeDocumentMoniker": "HospitalModels\\HospitalModels\\Patient.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Patient.cs",
+              "RelativeToolTip": "HospitalModels\\HospitalModels\\Patient.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T05:45:23.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Hospital.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Hospital.cs",
+              "RelativeDocumentMoniker": "HospitalModels\\HospitalModels\\Hospital.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Hospital.cs",
+              "RelativeToolTip": "HospitalModels\\HospitalModels\\Hospital.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABUAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-20T00:10:13.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DoctorResignationLog.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\DoctorResignationLog.cs",
+              "RelativeDocumentMoniker": "HospitalModels\\HospitalModels\\DoctorResignationLog.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\DoctorResignationLog.cs",
+              "RelativeToolTip": "HospitalModels\\HospitalModels\\DoctorResignationLog.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAswBIAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-17T09:16:04.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Doctor.cs",
+              "RelativeDocumentMoniker": "HospitalModels\\HospitalModels\\Doctor.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Doctor.cs",
+              "RelativeToolTip": "HospitalModels\\HospitalModels\\Doctor.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T11:57:35.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DiagnosisReport.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\DiagnosisReport.cs",
+              "RelativeDocumentMoniker": "HospitalModels\\HospitalModels\\DiagnosisReport.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\DiagnosisReport.cs",
+              "RelativeToolTip": "HospitalModels\\HospitalModels\\DiagnosisReport.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAuwBkAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T09:45:07.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Appointment.cs",
+              "RelativeDocumentMoniker": "HospitalModels\\HospitalModels\\Appointment.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Appointment.cs",
+              "RelativeToolTip": "HospitalModels\\HospitalModels\\Appointment.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAA7wCIAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T01:34:11.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Admin.cs",
+              "RelativeDocumentMoniker": "HospitalModels\\HospitalModels\\Admin.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalModels\\HospitalModels\\Admin.cs",
+              "RelativeToolTip": "HospitalModels\\HospitalModels\\Admin.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-19T22:20:11.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "HospitalsManagementSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAALkAAAAAAAAAAAAwwF8AAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T05:44:02.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "HospitalsManagementSystem\\Controllers\\PatientController.cs",
+              "ViewState": "AQIAAEkBAAAAAAAAAAAAwFIBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-19T10:09:08.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "HospitalsManagementSystem\\Controllers\\AdminController.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAUwBQAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T05:03:27.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SqlQuery_1.sql ",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\SqlQuery_1.sql",
+              "RelativeDocumentMoniker": "SqlQuery_1.sql",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\SqlQuery_1.sql",
+              "RelativeToolTip": "SqlQuery_1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-04-14T05:55:40.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AllAppoinments.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\AllAppoinments.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Doctor\\AllAppoinments.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\AllAppoinments.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Doctor\\AllAppoinments.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-18T18:56:09.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreatePassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\CreatePassword.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Home\\CreatePassword.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\CreatePassword.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Home\\CreatePassword.cshtml",
+              "ViewState": "AQIAAGwAAAAAAAAAAAAAAHUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T17:20:45.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-20T14:32:33.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-23T09:54:02.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MissedAppointments.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\MissedAppointments.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\MissedAppointments.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\MissedAppointments.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\MissedAppointments.cshtml",
+              "ViewState": "AQIAAFQAAAAAAAAAAAAQwGQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T19:14:29.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "JavaScript.js",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\JavaScript.js",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\JavaScript.js",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\JavaScript.js",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\JavaScript.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-04-23T09:53:53.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DeletePatient.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\DeletePatient.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\DeletePatient.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\DeletePatient.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\DeletePatient.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-20T00:45:03.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Home\\About.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-18T19:40:11.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ConsultAndBook.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ConsultAndBook.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\ConsultAndBook.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ConsultAndBook.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\ConsultAndBook.cshtml",
+              "ViewState": "AQIAAH4AAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-19T21:01:36.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CheckAvailability.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\CheckAvailability.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\CheckAvailability.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\CheckAvailability.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\CheckAvailability.cshtml",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAAAEQAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T04:54:10.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BookAppointment.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\BookAppointment.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\BookAppointment.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\BookAppointment.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\BookAppointment.cshtml",
+              "ViewState": "AQIAALoAAAAAAAAAAAAAAMoAAABTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T06:28:15.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PatientIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\PatientIndex.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\PatientIndex.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\PatientIndex.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\PatientIndex.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T10:41:18.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ViewAppointments.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ViewAppointments.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\ViewAppointments.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ViewAppointments.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\ViewAppointments.cshtml",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAAF0AAABHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T15:15:22.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAACgAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T06:38:50.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BookingSuccess.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\BookingSuccess.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Shared\\BookingSuccess.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\BookingSuccess.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Shared\\BookingSuccess.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T17:17:28.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DoctorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalBusinessRepositoryLayer\\DoctorRepository.cs",
+              "RelativeDocumentMoniker": "HospitalBusinessRepositoryLayer\\DoctorRepository.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalBusinessRepositoryLayer\\DoctorRepository.cs",
+              "RelativeToolTip": "HospitalBusinessRepositoryLayer\\DoctorRepository.cs",
+              "ViewState": "AQIAAIgAAAAAAAAAAADwv5AAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T23:26:11.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AdminRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalBusinessRepositoryLayer\\AdminRepository.cs",
+              "RelativeDocumentMoniker": "HospitalBusinessRepositoryLayer\\AdminRepository.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalBusinessRepositoryLayer\\AdminRepository.cs",
+              "RelativeToolTip": "HospitalBusinessRepositoryLayer\\AdminRepository.cs",
+              "ViewState": "AQIAAF0AAAAAAAAAAAAowHMAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T07:49:53.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalDataLayer\\App.config",
+              "RelativeDocumentMoniker": "HospitalDataLayer\\App.config",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalDataLayer\\App.config",
+              "RelativeToolTip": "HospitalDataLayer\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-04-17T14:56:21.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Readme.txt",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\packages\\Unity.Mvc5.1.4.0\\Readme.txt",
+              "RelativeDocumentMoniker": "packages\\Unity.Mvc5.1.4.0\\Readme.txt",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\packages\\Unity.Mvc5.1.4.0\\Readme.txt",
+              "RelativeToolTip": "packages\\Unity.Mvc5.1.4.0\\Readme.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-04-23T04:59:48.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\ChangePassword.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ChangePassword.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\ChangePassword.cshtml",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAAAEsAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T22:02:11.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PatientLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\PatientLayout.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Shared\\PatientLayout.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\PatientLayout.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Shared\\PatientLayout.cshtml",
+              "ViewState": "AQIAABQBAAAAAAAAAAAAAHQBAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T06:18:28.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ViewImage.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ViewImage.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\ViewImage.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ViewImage.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\ViewImage.cshtml",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABUAAABoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-18T19:39:13.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Shared\\AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\AdminLayout.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Shared\\AdminLayout.cshtml",
+              "ViewState": "AQIAACUBAAAAAAAAAAAcwC8BAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T04:16:50.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DoctorLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\DoctorLayout.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Shared\\DoctorLayout.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\DoctorLayout.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Shared\\DoctorLayout.cshtml",
+              "ViewState": "AQIAACgBAAAAAAAAAAAAADEBAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T23:59:23.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-20T02:48:47.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\Success.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Shared\\Success.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Shared\\Success.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Shared\\Success.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-18T05:08:24.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DoctorIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\DoctorIndex.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Doctor\\DoctorIndex.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\DoctorIndex.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Doctor\\DoctorIndex.cshtml",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAAAFsAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T23:22:44.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "showAppointments.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\showAppointments.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Doctor\\showAppointments.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\showAppointments.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Doctor\\showAppointments.cshtml",
+              "ViewState": "AQIAAFEAAAAAAAAAAAAAAHMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T00:11:01.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\Register.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Home\\Register.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\Register.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Home\\Register.cshtml",
+              "ViewState": "AQIAAIQAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T06:28:13.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ViewProfile.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ViewProfile.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\ViewProfile.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ViewProfile.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\ViewProfile.cshtml",
+              "ViewState": "AQIAAGEAAAAAAAAAAAAAAGcAAABSAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T22:22:09.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalDataLayer\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "HospitalDataLayer\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalDataLayer\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "HospitalDataLayer\\Migrations\\Configuration.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAQwBQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-20T01:22:10.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "202404200123353_New1.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalDataLayer\\Migrations\\202404200123353_New1.cs",
+              "RelativeDocumentMoniker": "HospitalDataLayer\\Migrations\\202404200123353_New1.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalDataLayer\\Migrations\\202404200123353_New1.cs",
+              "RelativeToolTip": "HospitalDataLayer\\Migrations\\202404200123353_New1.cs",
+              "ViewState": "AQIAAKsAAAAAAAAAAAAYwEUAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-20T01:23:41.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IPatient.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\InterfaceLayer\\IPatient.cs",
+              "RelativeDocumentMoniker": "InterfaceLayer\\IPatient.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\InterfaceLayer\\IPatient.cs",
+              "RelativeToolTip": "InterfaceLayer\\IPatient.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T12:30:41.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "SearchDoctors.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\SearchDoctors.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\SearchDoctors.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\SearchDoctors.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\SearchDoctors.cshtml",
+              "ViewState": "AQIAAGUAAAAAAAAAAAAAAJsAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-19T22:18:07.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "GetHospitalId1.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\GetHospitalId1.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\GetHospitalId1.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\GetHospitalId1.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\GetHospitalId1.cshtml",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAuwAgAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-20T00:21:56.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AdminIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\AdminIndex.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\AdminIndex.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\AdminIndex.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\AdminIndex.cshtml",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAuwGUAAABOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-14T09:10:24.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "SeePatients.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\SeePatients.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\SeePatients.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\SeePatients.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\SeePatients.cshtml",
+              "ViewState": "AQIAADAAAAAAAAAAAAAAADsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-19T23:36:55.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DoctorsByHospital.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\DoctorsByHospital.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\DoctorsByHospital.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\DoctorsByHospital.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\DoctorsByHospital.cshtml",
+              "ViewState": "AQIAADoAAAAAAAAAAAAAAEMAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-20T00:25:27.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\InterfaceLayer\\IAdmin.cs",
+              "RelativeDocumentMoniker": "InterfaceLayer\\IAdmin.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\InterfaceLayer\\IAdmin.cs",
+              "RelativeToolTip": "InterfaceLayer\\IAdmin.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAIwBsAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T17:39:50.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "GetHospitalId.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\GetHospitalId.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\GetHospitalId.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\GetHospitalId.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\GetHospitalId.cshtml",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAABgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-20T00:02:36.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "SeePayments.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\SeePayments.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\SeePayments.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\SeePayments.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\SeePayments.cshtml",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAACYAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-19T23:32:29.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "PaientsByHospital.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\PaientsByHospital.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\PaientsByHospital.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\PaientsByHospital.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\PaientsByHospital.cshtml",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAACcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-19T23:52:18.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "SeeDoctors.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\SeeDoctors.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\SeeDoctors.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\SeeDoctors.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\SeeDoctors.cshtml",
+              "ViewState": "AQIAACUAAAAAAAAAAAAAACsAAACIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-19T23:41:25.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AddDoctor.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\AddDoctor.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\AddDoctor.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\AddDoctor.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\AddDoctor.cshtml",
+              "ViewState": "AQIAAIQAAAAAAAAAAAAAAJQAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-19T23:17:51.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ViewDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\ViewDetails.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\ViewDetails.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\ViewDetails.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\ViewDetails.cshtml",
+              "ViewState": "AQIAADwAAAAAAAAAAAAAAEwAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T17:51:15.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\Edit.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\Edit.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACQAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T18:21:50.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Payment.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\Payment.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\Payment.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\Payment.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\Payment.cshtml",
+              "ViewState": "AQIAABwAAAAAAAAAAAAAACUAAABvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-19T10:00:01.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "TransactionHistory.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\TransactionHistory.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\TransactionHistory.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\TransactionHistory.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\TransactionHistory.cshtml",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAADEAAACDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-19T21:51:30.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ViewReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ViewReport.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\ViewReport.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\ViewReport.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\ViewReport.cshtml",
+              "ViewState": "AQIAAIEAAAAAAAAAAAAAAGUAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T14:01:32.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ViewImage.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\ViewImage.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Doctor\\ViewImage.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\ViewImage.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Doctor\\ViewImage.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-18T19:26:07.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ViewImage.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\ViewImage.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\ViewImage.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\ViewImage.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\ViewImage.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-18T19:42:54.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "GenerateReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\GenerateReport.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Doctor\\GenerateReport.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\GenerateReport.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Doctor\\GenerateReport.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAuwDcAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T10:03:43.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Doctor\\ChangePassword.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\ChangePassword.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Doctor\\ChangePassword.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAE0AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T02:20:44.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "UploadDocImage.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\UploadDocImage.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Home\\UploadDocImage.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\UploadDocImage.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Home\\UploadDocImage.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-14T16:14:20.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "UploadAdminImage.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\UploadAdminImage.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Home\\UploadAdminImage.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\UploadAdminImage.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Home\\UploadAdminImage.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T17:07:00.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "GetAllDoctorsLogs.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\GetAllDoctorsLogs.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\GetAllDoctorsLogs.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\GetAllDoctorsLogs.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\GetAllDoctorsLogs.cshtml",
+              "ViewState": "AQIAAFIAAAAAAAAAAAAAAGcAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-18T09:57:32.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "IDoctor.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\InterfaceLayer\\IDoctor.cs",
+              "RelativeDocumentMoniker": "InterfaceLayer\\IDoctor.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\InterfaceLayer\\IDoctor.cs",
+              "RelativeToolTip": "InterfaceLayer\\IDoctor.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T04:08:04.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\Edit.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Patient\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Patient\\Edit.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Patient\\Edit.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAADsAAACEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T22:59:22.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Web.config",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Web.config",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Web.config",
+              "RelativeToolTip": "HospitalsManagementSystem\\Web.config",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABQAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-04-15T11:08:33.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Web.config",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Web.config",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Web.config",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-04-18T17:07:14.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "ViewDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\ViewDetails.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Doctor\\ViewDetails.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\ViewDetails.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Doctor\\ViewDetails.cshtml",
+              "ViewState": "AQIAAEoAAAAAAAAAAAAAAGEAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T04:01:01.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "ViewConsultedPatients.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\ViewConsultedPatients.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Doctor\\ViewConsultedPatients.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\ViewConsultedPatients.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Doctor\\ViewConsultedPatients.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADQAAAB9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T09:40:28.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\Edit.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Doctor\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\Edit.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Doctor\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T18:39:53.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Home\\Login.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Home\\Login.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T11:15:26.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Resign.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\Resign.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Doctor\\Resign.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Doctor\\Resign.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Doctor\\Resign.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAACUAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-17T09:00:21.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Admin\\ChangePassword.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Admin\\ChangePassword.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Admin\\ChangePassword.cshtml",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAAB0AAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-16T17:49:28.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "UploadImage.cshtml",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\UploadImage.cshtml",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Views\\Home\\UploadImage.cshtml",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Views\\Home\\UploadImage.cshtml",
+              "RelativeToolTip": "HospitalsManagementSystem\\Views\\Home\\UploadImage.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T06:27:58.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "bootstrap-cyborg.css",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Content\\bootstrap-cyborg.css",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\Content\\bootstrap-cyborg.css",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\Content\\bootstrap-cyborg.css",
+              "RelativeToolTip": "HospitalsManagementSystem\\Content\\bootstrap-cyborg.css",
+              "ViewState": "AQIAAPMAAAAAAAAAAAAAAP0AAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-04-15T04:44:23.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "HospitalsManagementSystem\\App_Start\\BundleConfig.cs",
+              "ToolTip": "C:\\Users\\2327829\\source\\repos\\ChamberWebApp\\HospitalsManagementSystem\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "HospitalsManagementSystem\\App_Start\\BundleConfig.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAABkAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T04:44:35.076Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+﻿@model IEnumerable<HospitalManagementSystem.Models.Patient>
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>AssignedPatients</title>
+    <style>
+       teble,tr,th,td {
+            border:1px solid black;
+        }
+        table {
+            width : 100%
+        }
+
+    </style>
+</head>
+<body>
+    <h2>DoctorId : @ViewBag.Id</h2>
+    <h2>Assigned Patiens for @ViewBag.DoctorName </h2>
+    <table>
+        <tr>
+            <th>Patient Id</th>
+            <th>Patient Name</th>
+            <th>Patient Symptons</th>
+            <th>Patient phone</th>
+            <th>Patient Gender</th>
+            <th>Appointment Date</th>
+           
+        </tr>
+        @foreach(HospitalManagementSystem.Models.Patient item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem=>item.Id)</td>
+                <td>@Html.DisplayFor(modelItem => item.Name)</td>
+                <td>@Html.DisplayFor(modelItem => item.DiseaseSymptoms)</td>
+                <td>@Html.DisplayFor(modelItem => item.PatientPhone)</td>
+                <td>@Html.DisplayFor(modelItem => item.PatientGender)</td>
+                <td>@Html.DisplayFor(modelItem => item.Appointment)</td>
+            </tr>
+        }
+    </table>
+
+
+</body>
+</html>

@@ -1,0 +1,467 @@
+﻿@*<!DOCTYPE html>
+    <html>
+    <head>
+
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>@ViewBag.Title - My ASP.NET Application</title>
+        @Styles.Render("~/Content/css")
+        @Scripts.Render("~/bundles/modernizr")
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+        <style>
+
+
+            .dropdown {
+                position: relative;
+                display: inline-block;
+            }
+
+            .action-links {
+                display: none;
+                background-color: aliceblue;
+                min-width: 160px;
+                box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+                padding: 12px 16px;
+                position: absolute;
+            }
+
+                .action-links a {
+                    color: black;
+                    text-decoration: none;
+                    display: block;
+                }
+
+                    .action-links a:hover {
+                        background-color: #f1f1f1;
+                    }
+
+
+            /* Add a gradient background to the navbar */
+            .navbar {
+                background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+            }
+
+            /* Change the color of navbar text */
+            .navbar-dark .navbar-nav .nav-link {
+                color: #FFD700;
+            }
+
+            /* Change the color of the navbar brand */
+            .navbar-brand {
+                color: #FF4500;
+            }
+
+            /* Change the color of the navbar text on hover */
+            .navbar-dark .navbar-nav .nav-link:hover {
+                color: #FFFFFF;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="contener" style="background-color: antiquewhite; ">
+            <div class="group">
+                @{ HospitalDataLayer.HospitalDbContext context = new HospitalDataLayer.HospitalDbContext();
+                    string LoginId = (string)Session["LoginId"];
+                    HospitalModels.HospitalModels.Login login = context.Logins.Find(LoginId);
+                    int? LoginCount = login.LoginCount;
+                    string LoginRole = login.Role;
+                    HospitalModels.HospitalModels.Admin pat = context.Admins.Find(LoginId);
+                    string username = pat.AdminName;
+                    Session.Add("LoggedAdminName", username);
+
+                }
+            </div>
+        </div>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark bg-dark">
+            <div class="container">
+                <div class="dropdown">
+                    <span style="color:aliceblue;padding:0px 30px 0px 0px">&#9776;</span>
+
+                    <div class="action-links">
+                        <a href="https://localhost:44373/Admin/ChangePassword">Change Password</a>
+                        <a href="https://localhost:44373/Admin/ViewDetails">See your Profile</a>
+
+                    </div>
+                </div>
+                @Html.ActionLink("AdminPanel", "AdminIndex", "Admin", new { area = "" }, new { @class = "navbar-brand" })
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" title="Toggle navigation" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
+                    <script>
+                        $(document).ready(function () {
+                            $(".dropdown").mouseenter(function () {
+                                $(".action-links").show();
+                            });
+                            $(".dropdown").mouseleave(function () {
+                                $(".action-links").hide();
+                            });
+                        });
+                    </script>
+                    <ul class="navbar-nav flex-grow-1">
+                        <li>@Html.ActionLink("Home", "AdminIndex", "Admin", new { area = "" }, new { @class = "nav-link", @style = "color:floralwhite;" })</li>
+                        <li>@Html.ActionLink("About", "About", "Home", new { area = "" }, new { @class = "nav-link", @style = "color:floralwhite;" })</li>
+                        <li>@Html.ActionLink("Contact", "Contact", "Home", new { area = "" }, new { @class = "nav-link", @style = "color:floralwhite;" })</li>
+                    </ul>
+                    <p class="nav navbar-text navbar-right">@Html.ActionLink("Logout", "Login", "Home", new { area = "" }, new { @class = "nav-link" })</p>
+
+                    @if (LoginCount == 1)
+                    {
+                        <p class="nav navbar-text navbar-right">Welcome, @Session["LoggedAdminName"]!</p>
+                    }
+                    else
+                    {
+                        <p class="nav navbar-text navbar-right">Welcome back, @Session["LoggedAdminName"]!</p>
+                    }
+
+                    <p class="nav navbar-text navbar-right">
+                        &nbsp;&nbsp;&nbsp;
+                        @{
+                            HospitalModels.HospitalModels.UserImage userImage = context.UserImages.Find(LoginId);
+                            string imagepath = userImage.ImagePath;
+                            string useImagePath = "~/Content/Images/" + imagepath;
+                        }
+                        <a title="Upload Your Profile Image" href="https://localhost:44373/Home/UploadAdminImage">
+                            <img src="@Url.Content(useImagePath)" alt="Profile Image" width="60" height="60" style="border-radius: 50%;" />
+                        </a>
+
+
+
+
+                    </p>
+                </div>
+            </div>
+        </nav>
+        <div class="container body-content">
+            @RenderBody()
+            <hr />
+            <footer class="footer mt-auto py-3 bg-light">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>About Us</h5>
+                            <p>“ADOA - Ambition Drives Our Achievements. We are a company committed to managing hospital data with precision and care. Our ambition is to streamline healthcare processes, improve patient outcomes, and drive achievements in the medical field. We believe in the power of data to transform healthcare, and we’re dedicated to making that transformation a reality. Join us on our journey as we strive to achieve more, driven by our ambition.”</p>
+                        </div>
+                        <div class="col-md-3">
+                            <h5>Contact</h5>
+                            <p>
+                                123 Main Street<br />
+                                Town, Country<br />
+                                Phone: 01234 567890<br />
+                                Email: info@example.com
+                            </p>
+                        </div>
+                        <div class="col-md-3">
+                            <h5>Quick Links</h5>
+                            <ul class="list-unstyled">
+                                <li><a href="https://www.reliancehospitals.com/privacy-policy/">Privacy Policy</a></li>
+                                <li><a href="https://www.mcehospital.com/terms-conditions">Terms of Use</a></li>
+                                <li><a href="https://www.metropolisindia.com/blog/preventive-healthcare/patients-rights">Patient Rights</a></li>
+                            </ul>
+                        </div>
+                    </div><br />
+                    <div class="row">
+                        <div class="col">
+                            <p class="text-center">© AdoA (Ambition Drives Our Achievements)</p>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+
+        @Scripts.Render("~/bundles/jquery")
+        @Scripts.Render("~/bundles/bootstrap")
+        @RenderSection("scripts", required: false)
+    </body>
+    </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*@
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - My ASP.NET Application</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <style>
+
+
+        .dropdown{
+            position: relative;
+            display: inline-block;
+            
+        }
+
+        .action-links{
+            display: none;
+            background-color: aliceblue;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            padding: 12px 16px;
+            position: absolute;
+        }
+
+            .action-links a {
+                color: black;
+                text-decoration: none;
+                display: block;
+            }
+
+                .action-links a:hover {
+                    background-color: #f1f1f1;
+                }
+
+
+        .dropdown1 {
+            position: relative;
+            display: inline-block;
+            padding: 0px 20px 0px 0px;
+        }
+
+        .action-links1 {
+            display: none;
+            background-color: aliceblue;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            padding: 12px 16px;
+          
+            position: absolute;
+        }
+
+            .action-links1 a {
+                color: black;
+                text-decoration: none;
+                display: block;
+            }
+
+                .action-links1 a:hover {
+                    background-color: #f1f1f1;
+                }
+
+
+        /* Add a gradient background to the navbar */
+        .navbar {
+            background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+        }
+
+        /* Change the color of navbar text */
+        .navbar-dark .navbar-nav .nav-link {
+            color: #FFD700;
+        }
+
+        /* Change the color of the navbar brand */
+        .navbar-brand {
+            color: #FF4500;
+        }
+
+        /* Change the color of the navbar text on hover */
+        .navbar-dark .navbar-nav .nav-link:hover {
+            color: #FFFFFF;
+        }
+    </style>
+</head>
+<body>
+    <div class="contener" style="background-color: antiquewhite; ">
+        <div class="group">
+            @{ HospitalDataLayer.HospitalDbContext context = new HospitalDataLayer.HospitalDbContext();
+                string LoginId = (string)Session["LoginId"];
+                HospitalModels.HospitalModels.Login login = context.Logins.Find(LoginId);
+                int? LoginCount = 0;
+                if (login == null)
+                {
+                        <script type="text/javascript">
+                        alert("Session Expired Please Login Again")
+                        window.location.href = '@Url.Action("Login","Home")';
+                        </script>
+                    @*@Html.Action("Login","Home")*@
+                 }
+                    else
+                    {
+                        LoginCount = login.LoginCount;
+                        string LoginRole = login.Role;
+                        HospitalModels.HospitalModels.Admin pat = context.Admins.Find(LoginId);
+                        string username = pat.AdminName;
+                        Session.Add("LoggedAdminName", username);
+
+                    }
+
+                }
+        </div>
+    </div>
+    <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark bg-dark">
+        <div class="container-fluid">
+            <div class="dropdown">
+                <span style="color:aliceblue;padding:0px 30px 0px 0px">&#9776;</span>
+
+                <div class="action-links">
+                    <a href="https://localhost:44373/Admin/ChangePassword">Change Password</a>
+                    <a href="https://localhost:44373/Admin/ViewDetails">See your Profile</a>
+
+                </div>
+            </div>
+            @Html.ActionLink("AdminPanel", "AdminIndex", "Admin", new { area = "" }, new { @class = "navbar-brand" })
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" title="Toggle navigation" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
+                <script>
+                    $(document).ready(function () {
+                        $(".dropdown").mouseenter(function () {
+                            $(".action-links").show();
+                        });
+                        $(".dropdown").mouseleave(function () {
+                            $(".action-links").hide();
+                        });
+                    });
+                </script>
+                <ul class="navbar-nav flex-grow-1">
+                    <li>@Html.ActionLink("Home", "AdminIndex", "Admin", new { area = "" }, new { @class = "nav-link", @style = "color:floralwhite;" })</li>
+                    <li>@Html.ActionLink("About", "About", "Home", new { area = "" }, new { @class = "nav-link", @style = "color:floralwhite;" })</li>
+                    <li>@Html.ActionLink("Contact", "Contact", "Home", new { area = "" }, new { @class = "nav-link", @style = "color:floralwhite;" })</li>
+                </ul>
+                <p class="nav navbar-text navbar-right">@Html.ActionLink("Logout", "Login", "Home", new { area = "" }, new { @class = "nav-link" })</p>
+
+
+
+                <p class="nav navbar-text navbar-right">
+                    &nbsp;&nbsp;&nbsp;
+                    @{
+                        HospitalModels.HospitalModels.UserImage userImage = context.UserImages.Find(LoginId);
+                        string imagepath = userImage.ImagePath;
+                        string useImagePath = "~/Content/Images/" + imagepath;
+                    }
+                    <div class="dropdown1">
+
+                        <img src="@Url.Content(useImagePath)" alt="Profile Image" width="60" height="60" style="border-radius: 50%;" />
+
+
+                        <div class="action-links1">
+
+
+                            <a href="https://localhost:44373/Home/UploadAdminImage">Change Image</a>
+                            @Html.ActionLink("View Image", "ViewImage", "Admin")
+
+                        </div>
+
+                    </div>
+                    <div>
+                        @if (LoginCount == 1)
+                        {
+                            <p class="nav navbar-text navbar-right">Welcome, @Session["LoggedAdminName"]!</p>
+                        }
+                        else
+                        {
+                            <p class="nav navbar-text navbar-right">Welcome back, @Session["LoggedAdminName"]!</p>
+                        }
+                
+                    </div>
+                    <script>
+                        $(document).ready(function () {
+                            $(".dropdown1").mouseenter(function () {
+                                $(".action-links1").show();
+                            });
+                            $(".dropdown1").mouseleave(function () {
+                                $(".action-links1").hide();
+                            });
+                        });
+                    </script>
+
+
+
+                    </p>
+                </div>
+        </div>
+    </nav>
+    <div class="container body-content">
+        @RenderBody()
+        <hr />
+        <footer class="footer mt-auto py-3 bg-light">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-5">
+                        <h5 style="text-align:left">About Us</h5>
+                        <p style="text-align:left;width:400px">“ADOA - Ambition Drives Our Achievements. We are a company committed to managing hospital data with precision and care. Our ambition is to streamline healthcare processes, improve patient outcomes, and drive achievements in the medical field. We believe in the power of data to transform healthcare, and we’re dedicated to making that transformation a reality. Join us on our journey as we strive to achieve more, driven by our ambition.”</p>
+                    </div>
+                    <div class="col-md-3">
+                        <h5 style="text-align:center">Contact</h5>
+                        <p style="text-align:center">
+                            123 Main Street<br />
+                            Town, Country<br />
+                            Phone: 01234 567890<br />
+                            Email: info@example.com
+                        </p>
+                    </div>
+                    <div class="col-md-3">
+                        <h5 style="text-align:right">Quick Links</h5>
+                        <ul style="text-align:right" class="list-unstyled">
+                            <li><a href="https://www.reliancehospitals.com/privacy-policy/">Privacy Policy</a></li>
+                            <li><a href="https://www.mcehospital.com/terms-conditions">Terms of Use</a></li>
+                            <li><a href="https://www.metropolisindia.com/blog/preventive-healthcare/patients-rights">Patient Rights</a></li>
+                        </ul>
+                    </div>
+                </div><br />
+                <div class="row">
+                    <div class="col">
+                        <p class="text-center">© AdoA (Ambition Drives Our Achievements)</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>
+
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

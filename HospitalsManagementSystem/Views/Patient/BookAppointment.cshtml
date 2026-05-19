@@ -1,0 +1,407 @@
+﻿
+
+
+
+
+@model HospitalModels.HospitalModels.Appointment
+@{
+    ViewBag.Title = "BookAppointment";
+    Layout = "~/Views/Shared/PatientLayout.cshtml";
+}
+@*
+
+
+
+     Add Bootstrap CSS
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .form-container {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+
+            .form-container h2 {
+                margin-bottom: 30px;
+            }
+
+            .form-container .form-group label {
+                color: #6c757d;
+                font-weight: bold;
+            }
+
+            .form-container .btn-primary {
+                background-color: #007bff;
+                border-color: #007bff;
+            }
+
+                .form-container .btn-primary:hover {
+                    background-color: #0056b3;
+                    border-color: #0056b3;
+                }
+
+        .form-footer {
+            margin-top: 20px;
+        }
+    </style>
+
+
+    <marquee behavior="scroll" direction="left" scrollamount="5" style="color:black">Bookings Open from 11 PM to 5 PM Only</marquee>
+
+    <div class="container mt-5">
+        <div class="form-container">
+            <h2 class="text-center">Book Your Appointment</h2>
+
+            @using (Html.BeginForm("BookAppointment", "Patient", FormMethod.Post))
+            {
+                @Html.AntiForgeryToken()
+
+                <div class="form-group">
+                    @Html.LabelFor(model => model.AppointmentDate)
+                    @Html.EditorFor(model => model.AppointmentDate, new { htmlAttributes = new { @class = "form-control", @type = "date" } })
+                    @Html.ValidationMessageFor(model => model.AppointmentDate, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="form-group">
+                    @Html.LabelFor(model => model.Disease)<br />
+                    @Html.DropDownListFor(model => model.Disease,
+                        new List<SelectListItem> {
+                            new SelectListItem(){Text = "Fever: Elevated body temperature.", Value="Fever: Elevated body temperature.,General Physician"},
+                                                new SelectListItem(){Text = "Chills: Shivering due to cold or fever.",Value = "Chills: Shivering due to cold or fever.,General Physician"},
+    new SelectListItem(){Text = "Fatigue: Feeling excessively tired or weak.",Value="Fatigue: Feeling excessively tired or weak.,General Physician"},
+    new SelectListItem(){Text = "Nausea: Sensation of wanting to vomit.",Value="Nausea: Sensation of wanting to vomit.,Gastrointestinal"},
+    new SelectListItem(){Text = "Shortness of Breath: Difficulty breathing.",Value="Shortness of Breath: Difficulty breathing.,General Physician"},
+    new SelectListItem(){Text = "Dizziness: Feeling lightheaded or unsteady.",Value ="Dizziness: Feeling lightheaded or unsteady.,General Physician"},
+    new SelectListItem(){Text = "Sweating: Excessive perspiration.",Value = "Sweating: Excessive perspiration.,General Physician"},
+    new SelectListItem(){Text = "Weakness: Lack of strength.",Value="Weakness: Lack of strength.,General Physician"},
+    new SelectListItem(){Text = "Dry Mouth: Reduced saliva production.",Value="Dry Mouth: Reduced saliva production.,General Physician"},
+    new SelectListItem(){Text = "Sleepiness: Feeling excessively tired.",Value="Sleepiness: Feeling excessively tired.,General Physician"},
+    new SelectListItem(){Text = "Thirst: Intense desire for fluids.",Value="Thirst: Intense desire for fluids.,General Physician"},
+    new SelectListItem(){Text = "Paresthesia: Numbness or tingling sensations.",Value="Paresthesia: Numbness or tingling sensations.,General Physician"},
+    new SelectListItem(){Text = "Blurred Vision: Difficulty focusing eyesight.",Value ="Blurred Vision: Difficulty focusing eyesight.,Eye Specialist"},
+    new SelectListItem(){Text = "Hearing Loss: Reduced ability to hear.",Value="Hearing Loss: Reduced ability to hear.,General Physician"},
+    new SelectListItem(){Text = "Constipation: Difficulty passing stools.",Value="Constipation: Difficulty passing stools.,Gastrointestinal"},
+    new SelectListItem(){Text = "Diarrhea: Frequent loose or watery stools.",Value ="Diarrhea: Frequent loose or watery stools.,Gastrointestinal"},
+    new SelectListItem(){Text = "Itching: Skin irritation leading to scratching.",Value="Itching: Skin irritation leading to scratching.,Dermatologist"},
+    new SelectListItem(){Text = "Hair Loss (Alopecia): Abnormal hair shedding.",Value="Hair Loss (Alopecia): Abnormal hair shedding.,Dermatologist"},
+    new SelectListItem(){Text = "Swelling: Abnormal fluid accumulation.",Value="Swelling: Abnormal fluid accumulation.,General Physician"},
+    new SelectListItem(){Text ="Weight Loss: Unintentional reduction in body weight.",Value="Weight Loss: Unintentional reduction in body weight.,General Physician"},
+    new SelectListItem(){Text = "Weight Gain: Unintentional increase in body weight.",Value="Weight Gain: Unintentional increase in body weight.,General Physician"},
+    new SelectListItem(){Text = "Chest Pain: Discomfort in the chest area.", Value="Chest Pain: Discomfort in the chest area.,Cardiologist"},
+    new SelectListItem(){Text = "Palpitations: Awareness of heartbeats.", Value="Palpitations: Awareness of heartbeats.,Cardiologist"},
+    new SelectListItem(){Text = "Tachycardia: Rapid heart rate.", Value="Tachycardia: Rapid heart rate.,Cardiologist"},
+    new SelectListItem(){Text = "Bradycardia: Slow heart rate.", Value="Bradycardia: Slow heart rate.,Cardiologist"},
+    new SelectListItem(){Text = "Abdominal Pain: Discomfort in the abdomen.", Value="Abdominal Pain: Discomfort in the abdomen.,Gastrointestinal"},
+    new SelectListItem(){Text = "Bloating: Feeling of fullness or distension.", Value="Bloating: Feeling of fullness or distension.,Gastrointestinal"},
+    new SelectListItem(){Text = "Heartburn: Burning sensation in the chest.", Value="Heartburn: Burning sensation in the chest.,Gastrointestinal"},
+    new SelectListItem(){Text = "Vomiting: Forceful expulsion of stomach contents.", Value="Vomiting: Forceful expulsion of stomach contents.,Gastrointestinal"},
+    new SelectListItem(){Text = "Dysphagia: Difficulty swallowing.", Value="Dysphagia: Difficulty swallowing.,Gastrointestinal"},
+    new SelectListItem(){Text = "Flatulence: Excessive gas production.", Value="Flatulence: Excessive gas production.,Gastrointestinal"},
+    new SelectListItem(){Text = "Rectal Tenesmus: Feeling of incomplete bowel movement.", Value="Rectal Tenesmus: Feeling of incomplete bowel movement.,Gastrointestinal"},
+    new SelectListItem(){Text = "Dry Mouth: Reduced saliva production.", Value="Dry Mouth: Reduced saliva production.,otolaryngologist"},
+    new SelectListItem(){Text = "Epistaxis: Nosebleeds.", Value="Epistaxis: Nosebleeds.,otolaryngologist"},
+    new SelectListItem(){Text = "Halitosis: Bad breath.", Value="Halitosis: Bad breath.,otolaryngologist"},
+    new SelectListItem(){Text = "Sore Throat: Pain or discomfort in the throat.", Value="Sore Throat: Pain or discomfort in the throat.,otolaryngologist"},
+    new SelectListItem(){Text = "Toothache: Dental pain.", Value="Toothache: Dental pain.,Dentist"},
+    new SelectListItem(){Text = "Tinnitus: Ringing or buzzing in the ears.", Value="Tinnitus: Ringing or buzzing in the ears.,otolaryngologist"},
+    new SelectListItem(){Text = "Dizziness: Feeling unsteady", Value="Dizziness: Feeling unsteady,Neurologist"},
+    new SelectListItem(){Text = "Headache: Pain in the head.", Value="Headache: Pain in the head.,Neurologist"},
+    new SelectListItem(){Text = "Numbness: Loss of sensation.", Value="Numbness: Loss of sensation.,Neurologist"},
+    new SelectListItem(){Text = "Confusion: Mental disorientation.", Value="Confusion: Mental disorientation.,Neurologist"},
+    new SelectListItem(){Text = "Hallucination: Perceiving things that aren’t real.", Value="Hallucination: Perceiving things that aren’t real.,Neurologist"},
+    new SelectListItem(){Text = "Memory Impairment: Difficulty remembering.", Value="Memory Impairment: Difficulty remembering.,Neurologist"},
+    new SelectListItem(){Text = "Ataxia: Lack of coordination.", Value="Ataxia: Lack of coordination.,Neurologist"},
+    new SelectListItem(){Text = "Dysarthria: Difficulty speaking clearly.", Value="Dysarthria: Difficulty speaking clearly.,Neurologist"}
+                        }, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.Disease, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="form-group">
+                    <input type="submit" value="Check Availaility" class="btn btn-primary btn-block" />
+                </div>
+            }
+
+
+
+            <div class="form-footer text-center">
+                @Html.ActionLink("click me to go Home", "PatientIndex", "Patient", null, new { @class = "home-link", @style = "color:midnightblue;text-decoration:none" })
+            </div>
+
+        </div>
+    </div>
+*@
+
+
+
+
+
+
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+<style>
+    .card {
+        height: 500px;
+        background-color:aliceblue
+    }
+
+    body {
+        background-color: #f8f9fa;
+        
+    }
+
+    .form-container {
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.1);
+        padding: 20px;
+    }
+
+        .form-container h2 {
+            margin-bottom: 30px;
+        }
+
+        .form-container .form-group label {
+            color: #6c757d;
+            font-weight: bold;
+        }
+
+        .form-container .btn-primary {
+            background-color: #007bff;
+            border-color: #007bff;
+        }
+
+            .form-container .btn-primary:hover {
+                background-color: #0056b3;
+                border-color: #0056b3;
+            }
+    
+    .card-header, .card-footer {
+        background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+        color: aliceblue;
+    }
+
+    .form-footer {
+        margin-top: 20px;
+    }
+</style>
+
+
+<marquee behavior="scroll" direction="left" scrollamount="5" style="color:black">Bookings Open from 11 PM to 5 PM Only</marquee>
+
+<div class="container mt-5">
+    <div class="card">
+        <div class="card-header">
+            <h2 class="text-center">Book Your Appointment</h2>
+        </div>
+        <div class="card-body mt-5 d-flex justify-content-center align-items-center">
+            @using (Html.BeginForm("BookAppointment", "Patient", FormMethod.Post))
+            {
+                @Html.AntiForgeryToken()
+
+                <div class="form-group">
+                    @Html.LabelFor(model => model.AppointmentDate)
+                    @Html.EditorFor(model => model.AppointmentDate, new { htmlAttributes = new { @class = "form-control", @type = "date" } })
+                    @Html.ValidationMessageFor(model => model.AppointmentDate, "", new { @class = "text-danger" })
+                </div><br />
+
+                <div class="form-group">
+                    @Html.LabelFor(model => model.Disease)<br />
+                    @Html.DropDownListFor(model => model.Disease,
+    new List<SelectListItem> {
+        new SelectListItem(){Text = "Fever: Elevated body temperature.", Value="Fever: Elevated body temperature.,General Physician"},
+                            new SelectListItem(){Text = "Chills: Shivering due to cold or fever.",Value = "Chills: Shivering due to cold or fever.,General Physician"},
+new SelectListItem(){Text = "Fatigue: Feeling excessively tired or weak.",Value="Fatigue: Feeling excessively tired or weak.,General Physician"},
+new SelectListItem(){Text = "Nausea: Sensation of wanting to vomit.",Value="Nausea: Sensation of wanting to vomit.,Gastrointestinal"},
+new SelectListItem(){Text = "Shortness of Breath: Difficulty breathing.",Value="Shortness of Breath: Difficulty breathing.,General Physician"},
+new SelectListItem(){Text = "Dizziness: Feeling lightheaded or unsteady.",Value ="Dizziness: Feeling lightheaded or unsteady.,General Physician"},
+new SelectListItem(){Text = "Sweating: Excessive perspiration.",Value = "Sweating: Excessive perspiration.,General Physician"},
+new SelectListItem(){Text = "Weakness: Lack of strength.",Value="Weakness: Lack of strength.,General Physician"},
+new SelectListItem(){Text = "Dry Mouth: Reduced saliva production.",Value="Dry Mouth: Reduced saliva production.,General Physician"},
+new SelectListItem(){Text = "Sleepiness: Feeling excessively tired.",Value="Sleepiness: Feeling excessively tired.,General Physician"},
+new SelectListItem(){Text = "Thirst: Intense desire for fluids.",Value="Thirst: Intense desire for fluids.,General Physician"},
+new SelectListItem(){Text = "Paresthesia: Numbness or tingling sensations.",Value="Paresthesia: Numbness or tingling sensations.,General Physician"},
+new SelectListItem(){Text = "Blurred Vision: Difficulty focusing eyesight.",Value ="Blurred Vision: Difficulty focusing eyesight.,Eye Specialist"},
+new SelectListItem(){Text = "Hearing Loss: Reduced ability to hear.",Value="Hearing Loss: Reduced ability to hear.,General Physician"},
+new SelectListItem(){Text = "Constipation: Difficulty passing stools.",Value="Constipation: Difficulty passing stools.,Gastrointestinal"},
+new SelectListItem(){Text = "Diarrhea: Frequent loose or watery stools.",Value ="Diarrhea: Frequent loose or watery stools.,Gastrointestinal"},
+new SelectListItem(){Text = "Itching: Skin irritation leading to scratching.",Value="Itching: Skin irritation leading to scratching.,Dermatologist"},
+new SelectListItem(){Text = "Hair Loss (Alopecia): Abnormal hair shedding.",Value="Hair Loss (Alopecia): Abnormal hair shedding.,Dermatologist"},
+new SelectListItem(){Text = "Swelling: Abnormal fluid accumulation.",Value="Swelling: Abnormal fluid accumulation.,General Physician"},
+new SelectListItem(){Text ="Weight Loss: Unintentional reduction in body weight.",Value="Weight Loss: Unintentional reduction in body weight.,General Physician"},
+new SelectListItem(){Text = "Weight Gain: Unintentional increase in body weight.",Value="Weight Gain: Unintentional increase in body weight.,General Physician"},
+new SelectListItem(){Text = "Chest Pain: Discomfort in the chest area.", Value="Chest Pain: Discomfort in the chest area.,Cardiologist"},
+new SelectListItem(){Text = "Palpitations: Awareness of heartbeats.", Value="Palpitations: Awareness of heartbeats.,Cardiologist"},
+new SelectListItem(){Text = "Tachycardia: Rapid heart rate.", Value="Tachycardia: Rapid heart rate.,Cardiologist"},
+new SelectListItem(){Text = "Bradycardia: Slow heart rate.", Value="Bradycardia: Slow heart rate.,Cardiologist"},
+new SelectListItem(){Text = "Abdominal Pain: Discomfort in the abdomen.", Value="Abdominal Pain: Discomfort in the abdomen.,Gastrointestinal"},
+new SelectListItem(){Text = "Bloating: Feeling of fullness or distension.", Value="Bloating: Feeling of fullness or distension.,Gastrointestinal"},
+new SelectListItem(){Text = "Heartburn: Burning sensation in the chest.", Value="Heartburn: Burning sensation in the chest.,Gastrointestinal"},
+new SelectListItem(){Text = "Vomiting: Forceful expulsion of stomach contents.", Value="Vomiting: Forceful expulsion of stomach contents.,Gastrointestinal"},
+new SelectListItem(){Text = "Dysphagia: Difficulty swallowing.", Value="Dysphagia: Difficulty swallowing.,Gastrointestinal"},
+new SelectListItem(){Text = "Flatulence: Excessive gas production.", Value="Flatulence: Excessive gas production.,Gastrointestinal"},
+new SelectListItem(){Text = "Rectal Tenesmus: Feeling of incomplete bowel movement.", Value="Rectal Tenesmus: Feeling of incomplete bowel movement.,Gastrointestinal"},
+new SelectListItem(){Text = "Dry Mouth: Reduced saliva production.", Value="Dry Mouth: Reduced saliva production.,otolaryngologist"},
+new SelectListItem(){Text = "Epistaxis: Nosebleeds.", Value="Epistaxis: Nosebleeds.,otolaryngologist"},
+new SelectListItem(){Text = "Halitosis: Bad breath.", Value="Halitosis: Bad breath.,otolaryngologist"},
+new SelectListItem(){Text = "Sore Throat: Pain or discomfort in the throat.", Value="Sore Throat: Pain or discomfort in the throat.,otolaryngologist"},
+new SelectListItem(){Text = "Toothache: Dental pain.", Value="Toothache: Dental pain.,Dentist"},
+new SelectListItem(){Text = "Tinnitus: Ringing or buzzing in the ears.", Value="Tinnitus: Ringing or buzzing in the ears.,otolaryngologist"},
+new SelectListItem(){Text = "Dizziness: Feeling unsteady", Value="Dizziness: Feeling unsteady,Neurologist"},
+new SelectListItem(){Text = "Headache: Pain in the head.", Value="Headache: Pain in the head.,Neurologist"},
+new SelectListItem(){Text = "Numbness: Loss of sensation.", Value="Numbness: Loss of sensation.,Neurologist"},
+new SelectListItem(){Text = "Confusion: Mental disorientation.", Value="Confusion: Mental disorientation.,Neurologist"},
+new SelectListItem(){Text = "Hallucination: Perceiving things that aren’t real.", Value="Hallucination: Perceiving things that aren’t real.,Neurologist"},
+new SelectListItem(){Text = "Memory Impairment: Difficulty remembering.", Value="Memory Impairment: Difficulty remembering.,Neurologist"},
+new SelectListItem(){Text = "Ataxia: Lack of coordination.", Value="Ataxia: Lack of coordination.,Neurologist"},
+new SelectListItem(){Text = "Dysarthria: Difficulty speaking clearly.", Value="Dysarthria: Difficulty speaking clearly.,Neurologist"}
+    }, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.Disease, "", new { @class = "text-danger" })
+                </div><br />
+
+                <div class="form-group">
+                    <input type="submit" value="Check Availaility" class="btn btn-primary btn-block" />
+                </div><br />
+            }
+        </div>
+        <div class="card-footer text-center">
+            @Html.ActionLink("click me to go Home", "PatientIndex", "Patient", null, new { @class = "btn btn-danger", @style = "color:aliceblue;text-decoration:none" })
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+@*<style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .form-container {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+
+            .form-container h2 {
+                margin-bottom: 30px;
+            }
+
+            .form-container .form-group label {
+                color: #6c757d;
+                font-weight: bold;
+            }
+
+            .form-container .btn-primary {
+                background-color: #007bff;
+                border-color: #007bff;
+            }
+
+                .form-container .btn-primary:hover {
+                    background-color: #0056b3;
+                    border-color: #0056b3;
+                }
+
+        .card {
+            height: 300px;
+            width: 100%;
+        }
+
+        .form-footer {
+            margin-top: 20px;
+        }
+    </style>
+
+
+    <marquee behavior="scroll" direction="left" scrollamount="5" style="color:black">Bookings Open from 11 PM to 5 PM Only</marquee>
+    <div class="container mt-5 d-flex justify-content-center align-items-center" style="height: 100vh;">
+        <div class="card">
+            <div class="card-header">
+                <h2 class="text-center">Book Your Appointment</h2>
+            </div>
+            <div class="card-body">
+                @using (Html.BeginForm("BookAppointment", "Patient", FormMethod.Post))
+                {
+                    @Html.AntiForgeryToken()
+
+                    <div class="form-group">
+                        @Html.LabelFor(model => model.AppointmentDate)
+                        @Html.EditorFor(model => model.AppointmentDate, new { htmlAttributes = new { @class = "form-control", @type = "date" } })
+                        @Html.ValidationMessageFor(model => model.AppointmentDate, "", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="form-group">
+                        @Html.LabelFor(model => model.Disease)<br />
+                        @Html.DropDownListFor(model => model.Disease,
+    new List<SelectListItem> {
+    new SelectListItem(){Text = "Fever: Elevated body temperature.", Value="Fever: Elevated body temperature.,General Physician"},
+            new SelectListItem(){Text = "Chills: Shivering due to cold or fever.",Value = "Chills: Shivering due to cold or fever.,General Physician"},
+    new SelectListItem(){Text = "Fatigue: Feeling excessively tired or weak.",Value="Fatigue: Feeling excessively tired or weak.,General Physician"},
+    new SelectListItem(){Text = "Nausea: Sensation of wanting to vomit.",Value="Nausea: Sensation of wanting to vomit.,Gastrointestinal"},
+    new SelectListItem(){Text = "Shortness of Breath: Difficulty breathing.",Value="Shortness of Breath: Difficulty breathing.,General Physician"},
+    new SelectListItem(){Text = "Dizziness: Feeling lightheaded or unsteady.",Value ="Dizziness: Feeling lightheaded or unsteady.,General Physician"},
+    new SelectListItem(){Text = "Sweating: Excessive perspiration.",Value = "Sweating: Excessive perspiration.,General Physician"},
+    new SelectListItem(){Text = "Weakness: Lack of strength.",Value="Weakness: Lack of strength.,General Physician"},
+    new SelectListItem(){Text = "Dry Mouth: Reduced saliva production.",Value="Dry Mouth: Reduced saliva production.,General Physician"},
+    new SelectListItem(){Text = "Sleepiness: Feeling excessively tired.",Value="Sleepiness: Feeling excessively tired.,General Physician"},
+    new SelectListItem(){Text = "Thirst: Intense desire for fluids.",Value="Thirst: Intense desire for fluids.,General Physician"},
+    new SelectListItem(){Text = "Paresthesia: Numbness or tingling sensations.",Value="Paresthesia: Numbness or tingling sensations.,General Physician"},
+    new SelectListItem(){Text = "Blurred Vision: Difficulty focusing eyesight.",Value ="Blurred Vision: Difficulty focusing eyesight.,Eye Specialist"},
+    new SelectListItem(){Text = "Hearing Loss: Reduced ability to hear.",Value="Hearing Loss: Reduced ability to hear.,General Physician"},
+    new SelectListItem(){Text = "Constipation: Difficulty passing stools.",Value="Constipation: Difficulty passing stools.,Gastrointestinal"},
+    new SelectListItem(){Text = "Diarrhea: Frequent loose or watery stools.",Value ="Diarrhea: Frequent loose or watery stools.,Gastrointestinal"},
+    new SelectListItem(){Text = "Itching: Skin irritation leading to scratching.",Value="Itching: Skin irritation leading to scratching.,Dermatologist"},
+    new SelectListItem(){Text = "Hair Loss (Alopecia): Abnormal hair shedding.",Value="Hair Loss (Alopecia): Abnormal hair shedding.,Dermatologist"},
+    new SelectListItem(){Text = "Swelling: Abnormal fluid accumulation.",Value="Swelling: Abnormal fluid accumulation.,General Physician"},
+    new SelectListItem(){Text ="Weight Loss: Unintentional reduction in body weight.",Value="Weight Loss: Unintentional reduction in body weight.,General Physician"},
+    new SelectListItem(){Text = "Weight Gain: Unintentional increase in body weight.",Value="Weight Gain: Unintentional increase in body weight.,General Physician"},
+    new SelectListItem(){Text = "Chest Pain: Discomfort in the chest area.", Value="Chest Pain: Discomfort in the chest area.,Cardiologist"},
+    new SelectListItem(){Text = "Palpitations: Awareness of heartbeats.", Value="Palpitations: Awareness of heartbeats.,Cardiologist"},
+    new SelectListItem(){Text = "Tachycardia: Rapid heart rate.", Value="Tachycardia: Rapid heart rate.,Cardiologist"},
+    new SelectListItem(){Text = "Bradycardia: Slow heart rate.", Value="Bradycardia: Slow heart rate.,Cardiologist"},
+    new SelectListItem(){Text = "Abdominal Pain: Discomfort in the abdomen.", Value="Abdominal Pain: Discomfort in the abdomen.,Gastrointestinal"},
+    new SelectListItem(){Text = "Bloating: Feeling of fullness or distension.", Value="Bloating: Feeling of fullness or distension.,Gastrointestinal"},
+    new SelectListItem(){Text = "Heartburn: Burning sensation in the chest.", Value="Heartburn: Burning sensation in the chest.,Gastrointestinal"},
+    new SelectListItem(){Text = "Vomiting: Forceful expulsion of stomach contents.", Value="Vomiting: Forceful expulsion of stomach contents.,Gastrointestinal"},
+    new SelectListItem(){Text = "Dysphagia: Difficulty swallowing.", Value="Dysphagia: Difficulty swallowing.,Gastrointestinal"},
+    new SelectListItem(){Text = "Flatulence: Excessive gas production.", Value="Flatulence: Excessive gas production.,Gastrointestinal"},
+    new SelectListItem(){Text = "Rectal Tenesmus: Feeling of incomplete bowel movement.", Value="Rectal Tenesmus: Feeling of incomplete bowel movement.,Gastrointestinal"},
+    new SelectListItem(){Text = "Dry Mouth: Reduced saliva production.", Value="Dry Mouth: Reduced saliva production.,otolaryngologist"},
+    new SelectListItem(){Text = "Epistaxis: Nosebleeds.", Value="Epistaxis: Nosebleeds.,otolaryngologist"},
+    new SelectListItem(){Text = "Halitosis: Bad breath.", Value="Halitosis: Bad breath.,otolaryngologist"},
+    new SelectListItem(){Text = "Sore Throat: Pain or discomfort in the throat.", Value="Sore Throat: Pain or discomfort in the throat.,otolaryngologist"},
+    new SelectListItem(){Text = "Toothache: Dental pain.", Value="Toothache: Dental pain.,Dentist"},
+    new SelectListItem(){Text = "Tinnitus: Ringing or buzzing in the ears.", Value="Tinnitus: Ringing or buzzing in the ears.,otolaryngologist"},
+    new SelectListItem(){Text = "Dizziness: Feeling unsteady", Value="Dizziness: Feeling unsteady,Neurologist"},
+    new SelectListItem(){Text = "Headache: Pain in the head.", Value="Headache: Pain in the head.,Neurologist"},
+    new SelectListItem(){Text = "Numbness: Loss of sensation.", Value="Numbness: Loss of sensation.,Neurologist"},
+    new SelectListItem(){Text = "Confusion: Mental disorientation.", Value="Confusion: Mental disorientation.,Neurologist"},
+    new SelectListItem(){Text = "Hallucination: Perceiving things that aren’t real.", Value="Hallucination: Perceiving things that aren’t real.,Neurologist"},
+    new SelectListItem(){Text = "Memory Impairment: Difficulty remembering.", Value="Memory Impairment: Difficulty remembering.,Neurologist"},
+    new SelectListItem(){Text = "Ataxia: Lack of coordination.", Value="Ataxia: Lack of coordination.,Neurologist"},
+    new SelectListItem(){Text = "Dysarthria: Difficulty speaking clearly.", Value="Dysarthria: Difficulty speaking clearly.,Neurologist"}
+    }, new { htmlAttributes = new { @class = "form-control" } })
+                        @Html.ValidationMessageFor(model => model.Disease, "", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="form-group">
+                        <input type="submit" value="Check Availaility" class="btn btn-primary btn-block" />
+                    </div>
+                }
+            </div>
+            <div class="card-footer text-center">
+                @Html.ActionLink("click me to go Home", "PatientIndex", "Patient", null, new { @class = "home-link", @style = "color:midnightblue;text-decoration:none" })
+            </div>
+        </div>
+    </div>*@

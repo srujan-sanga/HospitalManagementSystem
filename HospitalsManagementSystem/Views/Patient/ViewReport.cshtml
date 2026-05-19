@@ -1,0 +1,142 @@
+﻿@*@model IEnumerable<HospitalModels.HospitalModels.DiagnosisReport>
+
+    @{
+        ViewBag.Title = "ViewReport";
+        Layout = "~/Views/Shared/PatientLayout.cshtml";
+    }
+
+    <h2>Your Reports</h2>
+
+
+    <table class="table">
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Doctor.Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Patient.Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ApppointmentId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Date)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Symptoms)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Advices)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Prescribed_Medicines)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ReviewDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.status)
+            </th>
+            <th></th>
+        </tr>
+
+    @foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Doctor.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Patient.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ApppointmentId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Date)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Symptoms)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Advices)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Prescribed_Medicines)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ReviewDate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.status)
+            </td>
+            <td>
+                @Html.ActionLink("Download", "Download","Patient", new { id = item.ReportId },null)
+            </td>
+        </tr>
+    }
+
+    </table>
+*@
+
+
+
+
+@model IEnumerable<HospitalModels.HospitalModels.DiagnosisReport>
+
+@{
+    ViewBag.Title = "ViewReport";
+    Layout = "~/Views/Shared/PatientLayout.cshtml";
+}
+
+<h2>Your Reports</h2>
+<head>
+    <style>
+        .card-header {
+            background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+            color:aliceblue;
+        }
+        span {
+            color:red;
+        }
+        body {
+            background-color:aliceblue;
+        }
+        .text-center {
+            color: aliceblue
+        }
+        .card-body {
+            background-color: gainsboro;
+        }
+
+        .card-footer {
+            background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+        }
+    </style>
+</head>
+    <body>
+        <div class="row">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-4">
+                    <div class="card mb-4 shadow-sm">
+                        <div class="card-header">
+                            <h4 class="my-0 font-weight-normal">@Html.DisplayFor(modelItem => item.Doctor.Name)</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title">@Html.DisplayFor(modelItem => item.Patient.Name)</h1>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li><span>Appointment ID:</span> @Html.DisplayFor(modelItem => item.ApppointmentId)</li>
+                                <li><span>Date:</span> @Html.DisplayFor(modelItem => item.Date)</li>
+                                <li><span>Symptoms:</span> @Html.DisplayFor(modelItem => item.Symptoms)</li>
+                                <li><span>Advices:</span> @Html.DisplayFor(modelItem => item.Advices)</li>
+                                <li><span>Prescribed Medicines:</span> @Html.DisplayFor(modelItem => item.Prescribed_Medicines)</li>
+                                <li><span>Review Date:</span> @Html.DisplayFor(modelItem => item.ReviewDate)</li>
+                                <li><span>Status:</span> @Html.DisplayFor(modelItem => item.status)</li>
+                            </ul>
+                            @Html.ActionLink("Download", "Download", "Patient", new { id = item.ReportId }, new { @class = "btn btn-lg btn-block btn-outline-primary" })
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </body>

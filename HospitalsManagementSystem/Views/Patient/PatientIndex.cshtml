@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    @{
+        ViewBag.Title = "PatientIndex";
+        Layout = "~/Views/Shared/PatientLayout.cshtml";
+
+
+}
+    @{
+        if (TempData["AccountDeleted"] != null && (bool)TempData["AccountDeleted"])
+        {
+            <script type="text/javascript">
+                alert("Your Account is Deleted Successfully And session will be Expired Soon");
+            </script>
+        }
+        if (TempData["changePasswordStatus"] != null)
+        {
+            <script type="text/javascript">
+                alert("@TempData["changePasswordStatus"].ToString()");
+            </script>
+        }
+        if (TempData["EditStatus"] != null)
+        {
+            <script type="text/javascript">
+                alert("@TempData["EditStatus"].ToString()");
+            </script>
+        }
+    }
+
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+
+
+
+
+
+
+
+</head>
+<body>
+
+    <style>
+        body {
+            background-color: aliceblue;
+        }
+
+        .hover-div {
+            width: 200px;
+            height: 50px;
+            background-color: #f5f5f5;
+            text-align: center;
+            line-height: 50px;
+            transition: background-color 0.5s ease;
+        }
+
+            .hover-div:hover {
+                background-color: #ddd;
+            }
+
+        .hover-div1:hover {
+            background-color: black;
+        }
+    </style>
+
+
+
+
+
+    <section>
+        <div class="common-div">
+
+            <h3 style="text-align:center;height:50px;color:black;font-style:italic;padding:20px 0px 0px 0px;font-display:revert-layer">Your Health Journey, Our Expertise: Explore Our Healthcare Services</h3><br />
+
+                        <table width="100%" style="background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%); ">
+                        <tr>
+                        <td width="30%">
+                        <a href="https://localhost:44373/Patient/BookAppointment"><img src="~/Content/Images/DoctorAppointment.jpg" alt="BookAppointment" style="vertical-align: middle;" height="200" width="240" /></a>
+                        </td>
+                        <td>
+                        @*<p style="width: 100%; text-align: center; padding: 25px 25px 25px 75px; color: tan; font-style: italic; font-family: 'Lucida Sans'">“Your Health, Our Priority: Book Your Appointment Today!”</p>*@
+                        @Html.ActionLink("“Your Health, Our Priority: Book Your Appointment Today!”", "BookAppointment", "Patient", null, new { @class = "no-underline", width = "100%", style = "font-weight:bold;size:50px;width: 100%; text-align: center; padding: 25px 25px 25px 75px; color:aliceblue ; font-style: italic; font-family: 'Lucida Sans';text-decoration:none" })
+                        </td>
+                        </tr>
+                        <tr style="background-color:aliceblue;">
+                        <td colspan="2"></td>
+                        </tr>
+                        <tr style="background-color:aliceblue;">
+                        <td colspan="2"></td>
+                        </tr>
+                        <tr style="background-color:aliceblue;">
+                        <td colspan="2"></td>
+                        </tr>
+                        <tr>
+                        <td width="30%">
+                        <a href="https://localhost:44373/Patient/ViewAppointments"><img src="~/Content/Images/seeYourAppointment.jpg" alt="ViewAppointment" style="vertical-align: middle;" height="200" width="240" /></a>
+                        </td>
+                        <td>
+                        @Html.ActionLink("Your Health Schedule at a Glance! View Your apppointments 😊", "ViewAppointments", "Patient", null, new { @class = "no-underline", width = "100%", style = "font-weight:bold;size:50px;width: 100%; text-align: center; padding: 25px 25px 25px 75px; color:aliceblue ; font-style: italic; font-family: 'Lucida Sans';text-decoration:none" })
+
+                        </td>
+
+                        </tr>
+
+                        <tr style="background-color:aliceblue;">
+                        <td colspan="2"></td>
+                        </tr>
+                        <tr style="background-color:aliceblue;">
+                        <td colspan="2"></td>
+                        </tr>
+                        <tr style="background-color:aliceblue;">
+                        <td colspan="2"></td>
+                        </tr>
+                        <tr>
+
+                        <td width="30%">
+                        <a href="https://localhost:44373/Patient/MissedAppointments"><img src="~/Content/Images/seeYourAppointment.jpg" alt="ViewAppointment" style="vertical-align: middle;" height="200" width="240" /></a>
+                        </td>
+                        <td>
+                        @Html.ActionLink("Don’t let your health take a backseat. Check Your Missed Appointments 😔", "MissedAppointments", "Patient", null, new { @class = "no-underline", width = "100%", style = "font-weight:bold;size:50px;width: 100%; text-align: center; padding: 25px 25px 25px 75px; color:aliceblue ; font-style: italic; font-family: 'Lucida Sans';text-decoration:none" })
+
+                        </td>
+
+                        </tr>
+                        <tr style="background-color:aliceblue;">
+                        <td colspan="2"></td>
+                        </tr>
+                        <tr style="background-color:aliceblue;">
+                        <td colspan="2"></td>
+                        </tr>
+                        <tr style="background-color:aliceblue;">
+                        <td colspan="2"></td>
+                        </tr>
+                        <tr>
+
+                        <td width="30%">
+                        <a href="https://localhost:44373/Patient/SearchDoctors"><img src="~/Content/Images/seeYourAppointment.jpg" alt="ViewAppointment" style="vertical-align: middle;" height="200" width="240" /></a>
+                        </td>
+                        <td>
+                        @Html.ActionLink("Search For Our Doctors By Specialization", "SearchDoctors", "Patient", null, new { @class = "no-underline", width = "100%", style = "font-weight:bold;size:50px;width: 100%; text-align: center; padding: 25px 25px 25px 75px; color:aliceblue ; font-style: italic; font-family: 'Lucida Sans';text-decoration:none" })
+
+                        </td>
+                        </tr>
+                        </table>
+        </div>
+    </section>
+</body>
+</html>
+
+
+
+

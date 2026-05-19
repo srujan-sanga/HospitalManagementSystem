@@ -1,0 +1,86 @@
+﻿
+    @{
+        ViewBag.Title = "FindDoctor";
+        Layout = "~/Views/Shared/AdminLayout.cshtml";
+    }
+
+    @model List<HospitalModels.HospitalModels.Doctor>
+<head>
+    <style>
+        .card, tr {
+            width: 100%
+        }
+        .main{
+          
+            height:500px    ;
+        }
+        .card-header, .card-footer {
+            background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+            color: aliceblue;
+            height: 30px;
+        }
+
+
+        td {
+            width: 20%;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+    <h2 style="color:green">Find Doctors using Doctor Id , Doctor Name or Specialization </h2><br />
+
+    @using (Html.BeginForm("FindDoctor", "Admin", FormMethod.Post))
+    {
+        <input type="text" name="search" style="width:50%" placeholder="search By above Mentioned Details" />
+        <button type="submit">search</button>
+    }
+    <div></div><br />
+    
+    @if (IsPost)
+    {
+        if (Model.Count() == 0)
+        {
+            <div class="mt-5 d-flex justify-content-center align-items-center">
+                <img src="~/Content/Images/not found.gif" height="250" width="250" style="justify-content:center"/>
+            </div>
+        }
+        else
+        {
+        <table width="100%">
+            <thead class="card-header">
+                <tr height="20px">
+                    <th>DoctorID</th>
+                    <th>Name</th>
+                    <th>Specialization</th>
+                    <th>Age</th>
+                    <th>Phone Number</th>
+                </tr>
+                <tr>
+                    <td colspan="5"></td>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var i in Model)
+                {
+                    <tr>
+                        <td>@i.Id</td>
+                        <td>@i.Name</td>
+                        <td>@i.Specialization</td>
+                        <td>@i.DoctorAge</td>
+                        <td>@i.Doctorphone</td>
+                    </tr>
+                }
+            </tbody>
+
+
+        </table>
+        }
+    }
+</div>
+</body>
+    
+
+
+
+

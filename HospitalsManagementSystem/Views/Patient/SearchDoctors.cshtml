@@ -1,0 +1,167 @@
+﻿
+@{
+    ViewBag.Title = "SearchDoctors";
+    Layout = "~/Views/Shared/PatientLayout.cshtml";
+
+
+}
+
+
+
+
+
+@model List<HospitalModels.HospitalModels.Doctor>
+<head>
+    <style>
+        .card, tr {
+            width: 100%
+        }
+
+        .main {
+            height: 500px;
+        }
+
+        .card-header, .card-footer {
+            background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+            color: aliceblue;
+            height: 30px;
+        }
+
+
+        td {
+            width: 20%;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        @if (TempData["IsPost"] == null)
+        {
+            <h2>Search Doctors By Specialiazation</h2>
+
+            using (Html.BeginForm("SearchDoctors", "Patient", FormMethod.Post))
+            {
+                <div class="form-group">
+                    <label for="specialization">Specialization:</label><br />
+                    <select name="specialization" id="specialization" class="form-control" required>
+                        <option value="General Physician">General Physician</option>
+                        <option value="GastroIntestinal">Gastrointestinal</option>
+                        <option value="Dentist">Dentist</option>
+
+                        <option value="Eye Specialist">Eye Specialist</option>
+                        <option value="Dermatologist">Dermatologist</option>
+                        <option value="Cardiologist">Cardiologist</option>
+                        <option value="otolaryngologist">otolaryngologist</option>
+                        <option value="Neurologist">Neurologist</option>
+                    </select>
+                </div>
+                <button type="submit">search</button>
+                <div></div><br />
+            }
+        }
+
+
+        else
+        {
+
+
+            /*This is for real posting back data*/
+            if (IsPost)
+            {
+                if (Model.Count() == 0)
+                {
+                    <div class="mt-5 d-flex justify-content-center align-items-center">
+                        <img src="~/Content/Images/not found.gif" height="250" width="250" style="justify-content:center" />
+                    </div>
+                }
+                else
+                {
+                    <table width="100%">
+                        <thead class="card-header">
+                            <tr height="20px">
+                                <th>DoctorID</th>
+                                <th>Name</th>
+                                <th>Specialization</th>
+                                <th>Age</th>
+                                <th>Phone Number</th>
+
+
+                            </tr>
+                            <tr>
+                                <td colspan="5"></td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var i in Model)
+                            {
+                                <tr>
+                                    <td>@i.Id</td>
+                                    <td>@i.Name</td>
+                                    <td>@i.Specialization</td>
+                                    <td>@i.DoctorAge</td>
+                                    <td>@i.Doctorphone</td>
+                                    <td>@Html.ActionLink("ViewProfile", "ViewDoctorProfile", "Patient", new { id = i.Id }, new { @class = "btn btn-secondary" })</td>
+                                </tr>
+                            }
+                        </tbody>
+
+
+                    </table><br />
+                    <div style="text-align:center">
+                        @Html.ActionLink("Back To Search", "SearchDoctors","Patient", new { @class = "btn btn-secondary" })
+                    </div>
+                }
+            }
+            else
+            {
+                if (Model.Count() == 0)
+                {
+                    <div class="mt-5 d-flex justify-content-center align-items-center">
+                        <img src="~/Content/Images/not found.gif" height="250" width="250" style="justify-content:center" />
+                    </div>
+                }
+                else
+                {
+                    <table width="100%">
+                        <thead class="card-header">
+                            <tr height="20px">
+                                <th>DoctorID</th>
+                                <th>Name</th>
+                                <th>Specialization</th>
+                                <th>Age</th>
+                                <th>Phone Number</th>
+
+
+                            </tr>
+                            <tr>
+                                <td colspan="5"></td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var i in Model)
+                            {
+                                <tr>
+                                    <td>@i.Id</td>
+                                    <td>@i.Name</td>
+                                    <td>@i.Specialization</td>
+                                    <td>@i.DoctorAge</td>
+                                    <td>@i.Doctorphone</td>
+                                    <td>@Html.ActionLink("ViewProfile", "ViewDoctorProfile", "Patient", new { id = i.Id }, new { @class = "btn btn-secondary" })</td>
+                                </tr>
+                            }
+                        </tbody>
+
+
+                    </table><br />
+                    <div style="text-align:center">
+                        @Html.ActionLink("Back To Search", "SearchDoctors","patient", new { @class = "btn btn-secondary" })
+                    </div>
+                }
+
+            }
+        }
+    </div>
+</body>
+
+
+

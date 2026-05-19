@@ -1,0 +1,62 @@
+﻿@model IEnumerable<HospitalManagementSystem.Models.Doctor>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+<p>
+    @Html.ActionLink("Create New", "Create","Doctor") |
+    @Html.ActionLink("Create New Patient","Create","Patient") |
+    @Html.ActionLink("View All Patients Details","Index","Patient")
+</p>
+<table class="table">
+    
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.Id)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Name)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Specialization)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.DoctorGender)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.DoctorPhone)
+        </th>
+        <th></th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Specialization)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DoctorGender)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DoctorPhone)
+            </td>
+            <td>
+                @Html.ActionLink("Edit", "Edit", "Doctor", new { id = item.Id }, null) |
+                @Html.ActionLink("Details", "Details", new { id = item.Id }) |
+                @Html.ActionLink("Delete", "Delete", "Doctor", new { id = item.Id }, null)
+
+            </td>
+        </tr>
+    }
+
+</table>

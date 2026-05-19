@@ -1,0 +1,62 @@
+﻿@model IEnumerable<HospitalModels.HospitalModels.Payment>
+
+@{
+    ViewBag.Title = "SeePayments";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<h2>SeePayments</h2>
+
+<style>
+    th {
+    
+    color:aliceblue
+    }
+</style>
+<table class="table">
+    <tr style=" background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%); ">
+        <th>TransactionID</th>
+        <th>
+            @Html.DisplayNameFor(model => model.Appointment.TimeSlot)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.TransactionDate)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.patientId)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NetAmount)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Status)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>@item.TransactionId</td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Appointment.TimeSlot)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.TransactionDate)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.patientId)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NetAmount)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Status)
+        </td>
+       
+    </tr>
+}
+
+</table><br />
+
+<h3 style="text-align:center;color:green">Total Amount : @Session["SumOfMoney"]</h3><br />
+<p style="text-align:center">@Html.ActionLink("Go Back", "AdminIndex", "Admin", new {@class ="btn btn-secondary"})</p>

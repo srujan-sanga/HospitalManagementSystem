@@ -1,0 +1,107 @@
+﻿@{
+    ViewBag.Title = "AdminIndex";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+@{
+    if (TempData["Message"] != null)
+    {
+        <script type="text/javascript">
+            alert("@TempData["Message"].ToString()");
+        </script>
+    }
+    if (TempData["AEditStatus"] != null)
+    {
+        <script type="text/javascript">
+        alert("@TempData["AEditStatus"].ToString()");
+        </script>
+    }
+   
+}
+@{
+    if (TempData["achangePasswordStatus"] != null)
+    {
+        <script type="text/javascript">
+            alert("@TempData["achangePasswordStatus"].ToString()");
+        </script>
+    }
+}
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #f0f0f0;
+        }
+
+        h2, p {
+            text-align: center;
+        }
+
+        .link-card {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 70%;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+            .link-card:hover {
+                transform: scale(1.05);
+                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            }
+
+            .link-card a {
+                color: #007bff;
+                text-decoration: none;
+            }
+
+                .link-card a:hover {
+                    color: #0056b3;
+                }
+    </style>
+</head>
+
+<body>
+    <div style="aspect-ratio: 4/2" class="container my-4">
+        <div class="container my-4">
+            <h2 class="mb-3">Admin Home</h2><br />
+
+            <div class="link-card">
+                @Html.ActionLink("Add Doctor", "AddDoctor")
+            </div>
+            <div class="link-card">
+                @Html.ActionLink("Approve Resignation and Remove Doctor", "GetAllDoctorsLogs")
+            </div>
+            @*<div class="link-card">
+            @Html.ActionLink("Edit Doctor", "EditDoctor")
+        </div>*@
+            <div class="link-card">
+                @Html.ActionLink("Find Doctor", "FindDoctor")
+            </div>
+            <div class="link-card">
+                @Html.ActionLink("See Payments", "SeePayments")
+            </div>
+            <div class="link-card">
+                @Html.ActionLink("See Patients", "SeePatients")
+            </div>
+            <div class="link-card">
+                @Html.ActionLink("See All Doctors", "SeeDoctors")
+            </div>
+            <div class="link-card">
+                @Html.ActionLink("Find All Patients by Hospital ID", "GetHospitalId")
+            </div>
+            <div class="link-card">
+                @Html.ActionLink("Find All Doctors by Hospital ID", "GetHospitalId1")
+            </div>
+
+        </div>
+    </div>
+</body>

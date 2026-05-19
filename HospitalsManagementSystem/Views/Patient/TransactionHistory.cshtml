@@ -1,0 +1,55 @@
+﻿@model IEnumerable<HospitalModels.HospitalModels.Payment>
+
+@{
+    ViewBag.Title = "TransactionHistory";
+    Layout = "~/Views/Shared/PatientLayout.cshtml";
+}
+
+<h2>TransactionHistory</h2>
+
+
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.Appointment.TimeSlot)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.TransactionDate)
+        </th>
+        <th>
+            Doctor ID
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NetAmount)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Status)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.Appointment.TimeSlot)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.TransactionDate)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Appointment.DoctorId)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NetAmount)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Status)
+        </td>
+        <td>
+           
+            @Html.ActionLink("Download", "DownloadTransaction","Patient",new { id=item.TransactionId }, new {@class="btn btn-danger"})
+        </td>
+    </tr>
+}
+
+</table>

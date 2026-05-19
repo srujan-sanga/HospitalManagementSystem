@@ -1,0 +1,67 @@
+﻿<head>
+
+    <script type="text/javascript">
+        window.history.forward();
+        function noBack() {
+            window.history.forward();
+        }
+    </script>
+    @{
+        ViewBag.Title = "Login";
+        Layout = "~/Views/Shared/_Layout.cshtml";
+    }
+
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    </head>
+        <body>
+            @using (Html.BeginForm("Login", "Home", FormMethod.Post, new { @class = "container mt-5" }))
+            {
+
+
+                <table>
+                    <tr width="100%">
+                        <td width="40%" style="padding:0px 30px 0px 0px">
+                            <div class="form-group">
+                                <label for="LoginId">Login Id</label>
+                                @Html.TextBox("LoginId", null, new { @class = "form-control" })
+                            </div>
+                            <div class="form-group">
+                                <label for="Password">Password</label>
+                                @Html.Password("Password", null, new { @class = "form-control" })
+                            </div>
+                            <div class="form-group">
+                                <label for="Role">Role</label>
+                                @Html.DropDownList("Role",
+                                    new List<SelectListItem>() {
+                                        new SelectListItem(){Text="Admin", Value="Admin"},
+                                        new SelectListItem(){Text="Patient", Value="Patient"},
+                                        new SelectListItem(){Text="Doctor", Value="Doctor"}
+                                    }, "Select..", new { @class = "form-control" })
+                            </div>
+                            <div class="form-group">
+                                <input type="submit" style="width:100%" value="Sign In" class="btn btn-primary">
+                            </div>
+                            <div class="form-footer text-center">
+                                New User? @Html.ActionLink("Sign-Up", "Register", "Home")
+                            </div>
+                        </td>
+                        <td style="padding:0px 0px 0px 50px">
+                            <img src="~/Content/Images/Doctors.jpeg" width="700" alt="Doctors Image" />
+                        </td>
+                    </tr>
+                </table>
+
+
+            }
+        </body>
+        @if (IsPost)
+        {
+            string ErrorMessage = (string)@ViewBag.ErrorMessage;
+            <p style="text-align:center;color:red">@ErrorMessage</p>
+        }
+
+
+
+
+   

@@ -1,0 +1,59 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Patient_Status</title>
+    <style>
+        th,td,tr{
+            border : 1px solid black;
+            
+            font-family:'Sans Serif Collection';
+        }
+     </style>
+</head>
+<body>
+    <table style="width:100%;border:1px solid black">
+        <tr>
+            <th>Status Id </th>
+            <th>Patient Status</th>
+            <th>Patient Id</th>
+            <th>Patient Name</th>
+            <th>Patient Phone</th>
+            <th>Assigned Doctor</th>
+        </tr>
+        @{ HospitalManagementSystem.Controllers.DoctorController dc = new HospitalManagementSystem.Controllers.DoctorController();
+            var query = from ps in dc.Context.PatientsStatus
+                        join p in dc.Context.Patients
+                        on ps.PatientId equals p.Id
+                        select new
+                        {
+                            id = ps.Id,
+                            status = ps.Status,
+                            patientId = ps.PatientId,
+                            name = p.Name,
+                            AssignedDoctor = p.Doctor.Name,
+                            Phone = p.PatientPhone
+
+                        };}
+        @foreach (var item in query)
+        {
+        <tr>
+            <td> @item.id </td>
+            <td> @item.status </td>
+            <td> @item.patientId </td>
+            <td> @item.name </td>
+            <td> @item.Phone </td>
+            <td> @item.AssignedDoctor </td>
+
+        </tr>
+           
+            
+        }
+    </table>
+</body>
+</html>

@@ -1,0 +1,57 @@
+﻿
+@model IEnumerable<HospitalModels.HospitalModels.Patient>
+
+@{
+    ViewBag.Title = "PaientsByHospital";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<h2>Paients By Hospital</h2>
+@if (IsPost)
+{
+
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.Name)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.PatientAge)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.PatientGender)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.PatientPhone)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model)
+{
+    <tr>
+        @{ HospitalDataLayer.HospitalDbContext context = new HospitalDataLayer.HospitalDbContext();
+            string path = context.UserImages.Find(item.Id).ImagePath;
+        }
+        <td>
+            <img src="@Url.Content("~/Content/Images/" + path)" alt="PatientProfileImage" style="border-radius:50%;width:40px;height:40px">
+
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Name)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.PatientAge)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.PatientGender)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.PatientPhone)
+        </td>
+
+    </tr>
+      }
+
+</table>
+            }

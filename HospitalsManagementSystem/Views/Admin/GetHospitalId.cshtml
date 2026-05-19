@@ -1,0 +1,25 @@
+﻿
+@{
+    ViewBag.Title = "GetHospitalId";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<h2>GetHospitalId</h2>
+
+@using (Html.BeginForm("PaientsByHospital", "Admin", FormMethod.Post))
+{
+    HospitalDataLayer.HospitalDbContext context = new HospitalDataLayer.HospitalDbContext();
+    List<HospitalModels.HospitalModels.Hospital> list = context.Hospitals.ToList();
+    <div style="justify-content:center">
+        <p>Choose Hospital</p>
+        <select name="Hospital" id="Hospital" class="form-control" required>
+            @foreach (var item in list)
+            {
+                <option value=@item.Id>@item.Name</option>
+
+            }
+
+        </select>
+        <input type="submit" value="search" />
+    </div>
+}

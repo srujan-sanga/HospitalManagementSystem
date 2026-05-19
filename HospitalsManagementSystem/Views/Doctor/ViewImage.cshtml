@@ -1,0 +1,30 @@
+﻿
+@{
+    ViewBag.Title = "ViewImage";
+    Layout = "~/Views/Shared/DoctorLayout.cshtml";
+}
+
+<h2 style="text-align:center">Your Image</h2>
+<div style="height:70vh">
+
+    <div>
+        @{
+            string currentUserId = (string)Session["LoginId"];
+            string useImagePath = (string)Session["AdminImage"];
+            HospitalDataLayer.HospitalDbContext context = new HospitalDataLayer.HospitalDbContext();
+            HospitalModels.HospitalModels.UserImage ui = context.UserImages.Find(currentUserId);
+            string id = ui.ImagePath;
+            var imagePath = "~/Content/Images/" + id;
+        }
+
+    </div>
+
+    <div class="mt-5 d-flex justify-content-center align-items-center">
+        <img src="@Url.Content(imagePath)" alt="profile" style="border-radius:30%"/>
+    </div>
+    <div class="mt-5 d-flex justify-content-center align-items-center">
+        @Html.ActionLink("Change Your Profile", "UploadDocImage", "Home", null, new { @class = "btn btn-secondary", @style = "text-align:center;" })
+
+    </div>
+</div>
+

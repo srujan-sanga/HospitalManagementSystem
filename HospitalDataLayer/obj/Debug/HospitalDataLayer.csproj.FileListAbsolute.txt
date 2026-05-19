@@ -1,0 +1,17 @@
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\bin\Debug\HospitalDataLayer.dll.config
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\bin\Debug\HospitalDataLayer.dll
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\bin\Debug\HospitalDataLayer.pdb
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\bin\Debug\EntityFramework.dll
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\bin\Debug\EntityFramework.xml
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\obj\Debug\HospitalDataLayer.csproj.AssemblyReference.cache
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\obj\Debug\HospitalDataLayer.csproj.CoreCompileInputs.cache
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\obj\Debug\Hospital.F6C381EC.Up2Date
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\obj\Debug\HospitalDataLayer.dll
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\obj\Debug\HospitalDataLayer.pdb
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\bin\Debug\HospitalModels.dll
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\bin\Debug\HospitalModels.pdb
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\obj\Debug\HospitalDataLayer.Migrations.New1.resources
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\obj\Debug\HospitalDataLayer.csproj.GenerateResource.cache
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalDataLayer\obj\Debug\HospitalDataLayer.Migrations.regexRemoved.resources

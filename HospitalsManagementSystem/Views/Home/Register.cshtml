@@ -1,0 +1,133 @@
+﻿@*@model HospitalModels.HospitalModels.Patient
+
+    @{
+        ViewBag.Title = "Register";
+    }
+
+    <h2>Register</h2>
+    @{
+        string PatientId = (string)Session["PatientId"];
+    }
+    @using (Html.BeginForm("Register", "Home", FormMethod.Post))
+    {
+        <table>
+            <tr>
+                <td>User ID</td>
+                <td>@PatientId@Html.HiddenFor(m => m.Id, new { @value = PatientId })</td>
+            </tr>
+            <tr>
+                <td>Enter Your Name</td>
+                <td>@Html.EditorFor(m => m.Name)</td>
+            </tr>
+            <tr>
+                <td>Enter Your Age</td>
+                <td>@Html.EditorFor(m => m.PatientAge)</td>
+            </tr>
+            <tr>
+                <td>Select Your Gender</td>
+                <td>@Html.RadioButtonFor(m => m.PatientGender, "Male")Male @Html.RadioButtonFor(m => m.PatientGender, "Female")Female </td>
+            </tr>
+            <tr>
+                <td>Enter Your PhoneNumber</td>
+                <td>@Html.EditorFor(m => m.PatientPhone)</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Next</button></td>
+            </tr>
+        </table>
+    }
+
+
+
+*@
+
+
+
+
+
+
+@model HospitalModels.HospitalModels.Patient
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - My ASP.NET Application</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #f5f5f5;
+        }
+
+        .form-container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+            border-radius: 15px;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+        }
+
+        .form-group label {
+            color: #007bff;
+        }
+
+        .form-group {
+            padding: 10px 0;
+        }
+
+        .btn-custom {
+            background-color: #28a745;
+            color: #fff;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <h2 class="text-center">SignUp</h2>
+            <hr />
+            @{
+                string PatientId = (string)Session["PatientId"];
+            }
+            @using (Html.BeginForm("Register", "Home", FormMethod.Post))
+            {
+
+                @Html.AntiForgeryToken()
+        <div class="form-group">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<label>Your Id:</label>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;@PatientId @Html.HiddenFor(m => m.Id, new { @value = PatientId })
+        </div>
+        <div class="form-group">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<label>Enter Name:</label>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;@Html.EditorFor(model => model.Name, new { @class = "form-control" })
+        </div>
+
+        <div class="form-group">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<label>Your Age:</label>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;@Html.EditorFor(model => model.PatientAge, new { @class = "form-control" })
+        </div>
+
+        <div class="form-group">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<label>Gender:</label>
+
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;@Html.RadioButtonFor(m => m.PatientGender, "Male") Male
+            @Html.RadioButtonFor(m => m.PatientGender, "Female") Female
+
+        </div>
+
+        <div class="form-group">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<label>Phone Number:</label>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;@Html.EditorFor(model => model.PatientPhone, new { @class = "form-control" })
+        </div>
+
+        <div class="form-group">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="submit" style="width:100" value="Next" class="btn btn-custom" />
+        </div>
+                    }
+                </div>
+            </div>
+</body>
+</html>

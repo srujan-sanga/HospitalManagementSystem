@@ -1,0 +1,38 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Registration Status</title>
+    <style>
+        .btn-link {
+            display: inline-block;
+            padding: 6px 12px;
+            margin-bottom: 0;
+            font-size: 14px;
+            font-weight: normal;
+            line-height: 1.42857143;
+            text-align: center;
+            white-space: nowrap;
+            vertical-align: middle;
+            cursor: pointer;
+            border: 1px solid transparent;
+            border-radius: 4px;
+            color: #fff;
+            background-color: #5cb85c;
+            border-color: #4cae4c;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div style="text-align:center">@ViewBag.LoginStatus</div><br />
+        <div style="width: 70%; text-align: center;margin: 0 auto; ">@Html.ActionLink("Go To Login Page", "Login", "Home", null, new { @class = "btn-link" })</div>
+    </div>
+</body>
+</html>

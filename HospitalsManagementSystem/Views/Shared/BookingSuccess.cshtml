@@ -1,0 +1,9 @@
+﻿
+@{
+    ViewBag.Title = "BookingSuccess";
+    Layout = "~/Views/Shared/PatientLayout.cshtml";
+}
+
+<div style="text-align:center">@ViewBag.SuccessMessage</div><br /><br />
+<div style="text-align:center">@Html.ActionLink("Go To User Home", "PatientIndex", "Patient", null, new {@class="btn btn-secondary" })</div>
+

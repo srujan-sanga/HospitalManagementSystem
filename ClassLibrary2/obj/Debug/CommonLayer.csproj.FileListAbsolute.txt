@@ -1,0 +1,6 @@
+C:\Users\2327829\source\repos\ChamberWebApp\ClassLibrary2\obj\Debug\CommonLayer.csproj.AssemblyReference.cache
+C:\Users\2327829\source\repos\ChamberWebApp\ClassLibrary2\obj\Debug\CommonLayer.csproj.CoreCompileInputs.cache
+C:\Users\2327829\source\repos\ChamberWebApp\ClassLibrary2\bin\Debug\ClassLibrary2.dll
+C:\Users\2327829\source\repos\ChamberWebApp\ClassLibrary2\bin\Debug\ClassLibrary2.pdb
+C:\Users\2327829\source\repos\ChamberWebApp\ClassLibrary2\obj\Debug\ClassLibrary2.dll
+C:\Users\2327829\source\repos\ChamberWebApp\ClassLibrary2\obj\Debug\ClassLibrary2.pdb

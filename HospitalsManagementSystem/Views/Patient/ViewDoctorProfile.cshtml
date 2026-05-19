@@ -1,0 +1,73 @@
+﻿@model HospitalModels.HospitalModels.Doctor
+
+@{
+    ViewBag.Title = "ViewDoctorProfile";
+    Layout = "~/Views/Shared/PatientLayout.cshtml";
+}
+
+<h2>Dr.@Model.Name's Profile</h2>
+
+<div style="justify-content:center;text-align:center">
+    @{ HospitalDataLayer.HospitalDbContext context = new HospitalDataLayer.HospitalDbContext();
+        string path = context.UserImages.Find(Model.Id).ImagePath;
+    }
+    <div style="justify-content:center">
+        <img src="@Url.Content("~/Content/Images/"+path)" alt="doctorProfileImage" style="border-radius:45%;height:250px;width:250px" >
+    </div>
+    <hr />
+    <div style="justify-content:center">
+        <dl class="dl-horizontal">
+            <dt>
+                @Html.DisplayNameFor(model => model.Hospital.Name)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Hospital.Name)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.Name)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Name)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.Specialization)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Specialization)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.Doctorphone)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Doctorphone)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.DoctorGender)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.DoctorGender)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.DoctorAge)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.DoctorAge)
+            </dd>
+
+
+        </dl>
+        @Html.ActionLink("Back to Docotors List", "SearchDoctors", "Admin", new { @class = "btn btn-secondary" })
+    </div>
+</div>
+

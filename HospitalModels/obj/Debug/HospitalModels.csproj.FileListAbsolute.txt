@@ -1,0 +1,6 @@
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalModels\bin\Debug\HospitalModels.dll
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalModels\bin\Debug\HospitalModels.pdb
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalModels\obj\Debug\HospitalModels.csproj.AssemblyReference.cache
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalModels\obj\Debug\HospitalModels.csproj.CoreCompileInputs.cache
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalModels\obj\Debug\HospitalModels.dll
+C:\Users\2327829\source\repos\ChamberWebApp\HospitalModels\obj\Debug\HospitalModels.pdb

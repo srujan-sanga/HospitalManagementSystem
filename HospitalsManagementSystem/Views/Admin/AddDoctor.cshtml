@@ -1,0 +1,168 @@
+﻿@*
+    @{
+        ViewBag.Title = "AddDoctor";
+        Layout = "~/Views/Shared/AdminLayout.cshtml";
+    }
+
+    <h2>AddDoctor</h2>
+
+
+    <div id="addDoctorForm">
+        @using (Html.BeginForm("AddDoctor", "Admin", FormMethod.Post))
+        {
+
+
+            <div class="form-group">
+                <label for="doctorName">Doctor Name:</label>
+                <input type="text" class="form-control" id="doctorName" name="doctorName" required>
+            </div><div class="form-group">
+                <label for="age">Age:</label>
+                <input type="number" class="form-control" id="age" name="age" required>
+            </div><div class="form-group">
+                <label for="phoneNumber">Phone Number:</label>
+                <input type="tel" class="form-control" id="phoneNumber" name="phoneNumber" required>
+            </div><div class="form-group">
+                <label for="gender">Gender:</label>
+                <select class="form-control" id="gender" name="gender">
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </div><div class="form-group">
+                <label for="specialization">Specialization:</label><br />
+                <select name="specialization" id="specialization" required>
+                    <option value="General Physician">General Physician</option>
+                    <option value="Gastroenterologist">Gastrointestinal</option>
+                    <option value="Eye Specialist">Eye Specialist</option>
+                    <option value="Dermatologist">Dermatologist</option>
+                    <option value="Cardiologist">Cardiologist</option>
+                    <option value="Otolaryngologist">otolaryngologist</option>
+                    <option value="Neurologist">Neurologist</option>
+                </select>
+
+    </div><div class="form-group">
+                <label for="hospital">Hospital:</label>
+                <select class="form-control" id="hospital" name="hospital">
+                    @{
+                        HospitalDataLayer.HospitalDbContext context = new HospitalDataLayer.HospitalDbContext();
+                        List<HospitalModels.HospitalModels.Hospital> hospitals = context.Hospitals.ToList();
+                        foreach (var i in hospitals)
+                        {
+                            <option value=@i.Id>@i.Name</option>
+                        }
+                    }
+
+                </select>
+            </div><br />
+            <button type="submit" class="btn btn-primary">Add Doctor</button>
+        }
+    </div>*@
+
+
+
+
+@{
+    ViewBag.Title = "AddDoctor";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #f0f0f0;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        #addDoctorForm {
+            width: 30%;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+            #addDoctorForm:hover {
+                transform: scale(1.05);
+                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            }
+
+        .form-group label {
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select {
+            margin-bottom: 15px;
+        }
+
+        button[type="submit"] {
+            display: block;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>AddDoctor</h2>
+
+    <div id="addDoctorForm">
+        @using (Html.BeginForm("AddDoctor", "Admin", FormMethod.Post))
+        {
+            <div class="form-group">
+                <label for="doctorName">Doctor Name:</label>
+                <input type="text" class="form-control" id="doctorName" name="doctorName" required>
+            </div>
+            <div class="form-group">
+                <label for="age">Age:</label>
+                <input type="number" class="form-control" id="age" name="age" required>
+            </div>
+            <div class="form-group">
+                <label for="phoneNumber">Phone Number:</label>
+                <input type="tel" class="form-control" id="phoneNumber" name="phoneNumber" required>
+            </div>
+            <div class="form-group">
+                <label for="gender">Gender:</label>
+                <select class="form-control" id="gender" name="gender">
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="specialization">Specialization:</label><br />
+                    <select name="specialization" id="specialization" class="form-control" required>
+                        <option value="General Physician">General Physician</option>
+                        <option value="GastroIntestinal">Gastrointestinal</option>
+                        <option value="Dentist">Dentist</option>
+                        <option value="Eye Specialist">Eye Specialist</option>
+                        <option value="Dermatologist">Dermatologist</option>
+                        <option value="Cardiologist">Cardiologist</option>
+                        <option value="otolaryngologist">otolaryngologist</option>
+                        <option value="Neurologist">Neurologist</option>
+                    </select>
+</div>
+            <div class="form-group">
+                <label for="hospital">Hospital:</label>
+                <select class="form-control" id="hospital" name="hospital">
+                    @{
+                        HospitalDataLayer.HospitalDbContext context = new HospitalDataLayer.HospitalDbContext();
+                        List<HospitalModels.HospitalModels.Hospital> hospitals = context.Hospitals.ToList();
+                        foreach (var i in hospitals)
+                        {
+                            <option value=@i.Id>@i.Name</option>
+                        }
+                    }
+                </select>
+            </div>
+            <br />
+            <button type="submit" class="btn btn-primary">Add Doctor</button>
+        }
+    </div>
+</body>

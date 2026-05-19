@@ -1,0 +1,120 @@
+﻿@model HospitalManagementSystem.Models.Patient
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Delete</title>
+    <style>
+        table, tr, td {
+            border:2px solid red;
+            font-style:italic;
+            font-weight:bold;
+        }
+    </style>
+</head>
+<body>
+    <h3>Are you sure you want to delete this?</h3>
+    <div>
+        <h4>Patient</h4>
+        <hr />
+        <table>
+            <tr>
+                <td>
+                    Doctor Name
+                </td>
+                <td>
+                    @Html.DisplayFor(model => model.Doctor.Name)
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Patient Name
+                </td>
+                <td>
+                    @Html.DisplayFor(model => model.Name)
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    @Html.DisplayNameFor(model => model.DiseaseSymptoms)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => model.DiseaseSymptoms)
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    @Html.DisplayNameFor(model => model.Appointment)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => model.Appointment)
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    @Html.DisplayNameFor(model => model.PatientPhone)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => model.PatientPhone)
+                </td>
+            </tr>
+        </table>
+
+        @using (Html.BeginForm("Delete", "Patient", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+
+            <div class="form-actions no-color">
+                <input type="submit" value="Delete" class="btn btn-default" /> |
+                @Html.ActionLink("Back to List", "Index")
+            </div>
+        }
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

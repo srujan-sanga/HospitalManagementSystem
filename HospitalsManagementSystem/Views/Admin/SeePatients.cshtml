@@ -1,0 +1,60 @@
+﻿@model IEnumerable<HospitalModels.HospitalModels.Patient>
+
+@{
+    ViewBag.Title = "SeePatients";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<h2>All Patients</h2>
+
+
+<table class="table">
+    <tr>
+        <th>
+           
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Name)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.PatientAge)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.PatientGender)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.PatientPhone)
+        </th>
+        <th></th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            @{
+
+                HospitalDataLayer.HospitalDbContext context = new HospitalDataLayer.HospitalDbContext();
+                string path = context.UserImages.Find(item.Id).ImagePath;
+            }
+            <td>
+                <img src="@Url.Content("~/Content/Images/"+path)" alt="doctorProfileImage" style="border-radius:50%;height:40px;width:40px;">
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PatientAge)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PatientGender)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PatientPhone)
+            </td>
+
+        </tr>
+    }
+
+</table><br />
+
+@Html.ActionLink("Go Back", "AdminIndex","Admin", new {@class="btn btn-secondary"})

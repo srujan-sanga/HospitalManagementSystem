@@ -1,0 +1,15 @@
+﻿
+@{
+    ViewBag.Title = "DeletePatient";
+    Layout = "~/Views/Shared/PatientLayout.cshtml";
+}
+@using (Html.BeginForm("DeletePatient", "Patient", FormMethod.Post))
+{
+<div style="text-align:center">
+    <h2 style="color:red">Are You Sure that you want to delete the Account ? </h2>
+    <p style="color:red">Your Account Will be deleted permanantly and Data Will Be Deleted Forever..</p>
+    <p style="color:red">Please Confirm</p>
+    <button class="btn btn-danger" type="submit">Confirm</button>
+</div>
+}
+

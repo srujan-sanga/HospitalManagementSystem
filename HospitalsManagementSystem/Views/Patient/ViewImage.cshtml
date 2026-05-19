@@ -1,0 +1,28 @@
+﻿
+@{
+    ViewBag.Title = "ViewImage";
+    Layout = "~/Views/Shared/PatientLayout.cshtml";
+}
+
+
+
+<h2 style="text-align:center">Your Profile Image</h2>
+<div style="height:80vh">
+    <div class="mt-5 d-flex justify-content-center align-items-center" style="justify-content:center">
+
+        @{
+            string currentUserId = (string)Session["LoginId"];
+            HospitalDataLayer.HospitalDbContext context = new HospitalDataLayer.HospitalDbContext();
+            HospitalModels.HospitalModels.UserImage ui = context.UserImages.Find(currentUserId);
+            string id = ui.ImagePath;
+            var imagePath = "~/Content/Images/" + id;
+        }
+    </div>
+    <div class="mt-5 d-flex justify-content-center align-items-center">
+        <img src="@Url.Content(imagePath)" alt="profile" style="border-radius:30%;height:280px;width:300px;"/>
+    </div>
+    <div class="mt-5 d-flex justify-content-center align-items-center">
+        @Html.ActionLink("Change Your Profile", "UploadImage", "Home", null, new { @class = "btn btn-secondary" })
+
+    </div>
+</div>

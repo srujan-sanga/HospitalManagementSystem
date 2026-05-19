@@ -1,0 +1,163 @@
+﻿@*@model HospitalModels.HospitalModels.Doctor
+
+    @{
+        ViewBag.Title = "ViewDetails";
+        Layout = "~/Views/Shared/DoctorLayout.cshtml";
+    }
+
+    <h2>ViewDetails</h2>
+
+    <div>
+        <h4>Doctor</h4>
+        <hr />
+        <dl class="dl-horizontal">
+            <dt>
+                @Html.DisplayNameFor(model => model.Hospital.Name)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Hospital.Name)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.Name)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Name)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.Specialization)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Specialization)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.Doctorphone)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Doctorphone)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.DoctorGender)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.DoctorGender)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.DoctorAge)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.DoctorAge)
+            </dd>
+
+        </dl>
+    </div>
+    <p>
+        @Html.ActionLink("Edit", "Edit", new { id = Model.Id }) |
+        @Html.ActionLink("Back to Home", "DoctorIndex")
+    </p>
+*@
+
+
+
+
+@model HospitalModels.HospitalModels.Doctor
+
+@{
+    ViewBag.Title = "ViewDetails";
+    Layout = "~/Views/Shared/DoctorLayout.cshtml";
+}
+
+<head>
+    <style>
+        body {
+            background-color: aliceblue;
+        }
+
+        .card-header {
+            background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+        }
+
+        .text-center {
+            color: aliceblue
+        }
+
+        .card-footer {
+            background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+        }
+
+        .card-body {
+            background-color: aliceblue;
+            justify-content: center;
+        }
+    </style>
+</head>
+<div class="container bg-light py-3">
+    <div class="card">
+        <div class="card-header bg-primary text-white">
+            <h2>ViewDetails</h2>
+        </div>
+        <div class="card-body">
+            <h4 class="card-title">Doctor</h4>
+            <hr />
+            <dl class="row">
+                <dt class="col-sm-3">
+                    @Html.DisplayNameFor(model => model.Hospital.Name)
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.Hospital.Name)
+                </dd>
+
+                <dt class="col-sm-3">
+                    @Html.DisplayNameFor(model => model.Name)
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.Name)
+                </dd>
+
+                <dt class="col-sm-3">
+                    @Html.DisplayNameFor(model => model.Specialization)
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.Specialization)
+                </dd>
+
+                <dt class="col-sm-3">
+                    @Html.DisplayNameFor(model => model.Doctorphone)
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.Doctorphone)
+                </dd>
+
+                <dt class="col-sm-3">
+                    @Html.DisplayNameFor(model => model.DoctorGender)
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.DoctorGender)
+                </dd>
+
+                <dt class="col-sm-3">
+                    @Html.DisplayNameFor(model => model.DoctorAge)
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.DoctorAge)
+                </dd>
+            </dl>
+        </div>
+        <div class="card-footer">
+            <p>
+                @Html.ActionLink("Edit", "Edit", new { id = Model.Id }, new { @class = "btn btn-primary" }) |
+                @Html.ActionLink("Back to Home", "DoctorIndex", null, new { @class = "btn btn-danger" })
+            </p>
+        </div>
+    </div>
+</div>

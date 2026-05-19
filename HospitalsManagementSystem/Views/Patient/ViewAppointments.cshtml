@@ -1,0 +1,111 @@
+﻿@model IEnumerable<HospitalModels.HospitalModels.Appointment>
+@{
+    ViewBag.Title = "ViewAppointments";
+    Layout = "~/Views/Shared/PatientLayout.cshtml";
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Appointments</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .card {
+            border-radius: 20px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.15);
+        }
+
+        .a {
+            background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+        }
+
+        .b {
+            color: aliceblue;
+        }
+
+        td {
+            color: aliceblue;
+        }
+
+        .card-header {
+            background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+            background-color: #6c757d;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .card-body {
+            background-color: #e9ecef;
+        }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <div class="card">
+            <div class="card-header">
+                Your Appointments
+            </div>
+            <div class="card-body">
+                <table class="table">
+                    <tr>
+                        <th>
+                            Doctor Name
+                        </th>
+
+                        <th>
+                            @Html.DisplayNameFor(model => model.AppointmentDate)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.TimeSlot)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.Disease)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.Status)
+                        </th>
+                        <th></th>
+                    </tr>
+
+                    @foreach (var item in Model)
+                    {
+                        <tr class="a">
+                            <td>
+                                @Html.DisplayFor(modelItem => item.Doctor.Name)
+                            </td>
+
+                            <td>
+                                @Html.DisplayFor(modelItem => item.AppointmentDate)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.TimeSlot)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.Disease)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.Status)
+                            </td>
+                            <td>
+                                @if (item.Status == "Report Generated")
+                                {
+                                    @Html.ActionLink("Report", "ViewReport","Patient",null, new { @class = "b" })
+
+                                }
+                                else
+                                {@Html.ActionLink("Delete", "Delete", new { id = item.AppointmentId }, new { @class = "b" })
+                            }
+                            </td>
+                        </tr>
+                    }
+
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

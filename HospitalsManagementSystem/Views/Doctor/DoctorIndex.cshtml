@@ -1,0 +1,120 @@
+﻿@*
+    @{
+        ViewBag.Title = "DoctorIndex";
+        Layout = "~/Views/Shared/DoctorLayout.cshtml";
+    }
+    @{
+        if (TempData["dchangePasswordStatus"] != null)
+        {
+            <script type="text/javascript">
+                alert("@TempData["dchangePasswordStatus"].ToString()");
+            </script>
+        }
+        if (TempData["EditStatus"] != null)
+        {
+            <script type="text/javascript">
+                alert("@TempData["EditStatus"].ToString()");
+            </script>
+        }
+    }
+    <h2>DoctorIndex</h2>
+    @Html.ActionLink("See Your Apointments", "ShowAppointments", "Doctor")
+    <br />
+    @Html.ActionLink("Generate Report", "ViewConsultedPatients", "Doctor")<br />
+*@
+
+
+
+
+
+
+@{
+    ViewBag.Title = "DoctorIndex";
+    Layout = "~/Views/Shared/DoctorLayout.cshtml";
+}
+
+<style>
+    .link-card {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 70%;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: #f8f9fa;
+        border-radius: 5px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+        text-align: center;
+        margin-bottom: 20px;
+        transition: all 0.3s ease;
+    }
+
+        .link-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .link-card a {
+            color: #007bff;
+            text-decoration: none;
+        }
+    section {
+     height:100vh;
+    }
+
+            .link-card a:hover {
+                color: #0056b3;
+            }
+</style>
+
+@{
+    if (TempData["dchangePasswordStatus"] != null)
+    {
+        <script type="text/javascript">
+            alert("@TempData["dchangePasswordStatus"].ToString()");
+        </script>
+    }
+    if (TempData["DEditStatus"] != null)
+    {
+        <script type="text/javascript">
+        alert("@TempData["DEditStatus"].ToString()");
+        </script>
+    }
+    if (TempData["ResignStatus"] != null)
+    {
+        <script type="text/javascript">
+        alert("@TempData["ResignStatus"].ToString()");
+        </script>
+    }
+
+}
+
+<div style="height:10vh;"></div>
+<section>
+    <div class="link-card">
+        @Html.ActionLink("See Your Appointments", "ShowAppointments", "Doctor")
+    </div>
+
+    <div class="link-card">
+        @Html.ActionLink("Generate Report", "ViewConsultedPatients", "Doctor")
+    </div>
+    @{
+        HospitalDataLayer.HospitalDbContext context = new HospitalDataLayer.HospitalDbContext();
+        string currentId = (string)Session["LoginId"];
+        HospitalModels.HospitalModels.DoctorResignationLog drl = context.DoctorResignationLogs.Where(m => m.DoctorId == currentId && m.Status == "Applied").FirstOrDefault();
+
+    }
+    @if (drl != null)
+    {
+        <div class="link-card">
+            @Html.ActionLink("Changed Your Mind?? Cancel Resignation!!", "CancelResignation", "Doctor")
+        </div>
+    }
+    else
+    {
+        <div class="link-card">
+            @Html.ActionLink("Resign", "Resign", "Doctor")
+        </div>
+    }
+
+</section>

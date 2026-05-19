@@ -1,0 +1,113 @@
+﻿@*@model HospitalModels.HospitalModels.Patient
+
+    @{
+        ViewBag.Title = "ViewProfile";
+        Layout = "~/Views/Shared/PatientLayout.cshtml";
+    }
+
+    <h2>ViewProfile</h2>
+
+    <div>
+        <h4>Patient</h4>
+        <hr />
+        <dl class="dl-horizontal">
+            <dt>
+                User Id
+            </dt>
+            <dd>
+                @Session["LoginId"]
+            </dd>
+            <dt>
+                @Html.DisplayNameFor(model => model.Name)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Name)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.PatientAge)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.PatientAge)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.PatientGender)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.PatientGender)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.PatientPhone)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.PatientPhone)
+            </dd>
+
+        </dl>
+    </div>
+    <p>
+        @Html.ActionLink("Edit", "Edit", new { id = Model.Id }) |
+        @Html.ActionLink("Back to List", "Index")
+    </p>
+*@
+
+
+
+
+
+
+@model HospitalModels.HospitalModels.Patient
+
+@{
+    ViewBag.Title = "ViewProfile";
+    Layout = "~/Views/Shared/PatientLayout.cshtml";
+}
+<head>
+    <style>
+        .card-header {
+            background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+        }
+        .text-center {
+            color:aliceblue
+        }
+        .card-footer {
+            background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+        }
+    </style>
+</head>
+<div class="container mt-5">
+    <div class="card">
+        <div class="card-header">
+            <h2 class="text-center">View Profile</h2>
+        </div>
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-3">User Id</dt>
+                <dd class="col-sm-9">@Session["LoginId"]</dd>
+
+                <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Name)</dt>
+                <dd class="col-sm-9">@Html.DisplayFor(model => model.Name)</dd>
+
+                <dt class="col-sm-3">@Html.DisplayNameFor(model => model.PatientAge)</dt>
+                <dd class="col-sm-9">@Html.DisplayFor(model => model.PatientAge)</dd>
+
+                <dt class="col-sm-3">@Html.DisplayNameFor(model => model.PatientGender)</dt>
+                <dd class="col-sm-9">@Html.DisplayFor(model => model.PatientGender)</dd>
+
+                <dt class="col-sm-3">@Html.DisplayNameFor(model => model.PatientPhone)</dt>
+                <dd class="col-sm-9">@Html.DisplayFor(model => model.PatientPhone)</dd>
+            </dl>
+        </div>
+        <div class="card-footer text-center">
+            @Html.ActionLink("Edit", "Edit", new { id = Model.Id }, new { @class = "btn btn-primary" })
+            @Html.ActionLink("Delete Your Account", "DeletePatient","Patient",new { id = Model.Id }, new { @class = "btn btn-danger" })
+            @Html.ActionLink("Back to Home", "PatientIndex", null, new { @class = "btn btn-secondary" })
+        </div>
+    </div>
+</div>
